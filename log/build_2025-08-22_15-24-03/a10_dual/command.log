@@ -1,2 +1,0 @@
-Invoking command in '/home/allen/ros2_ws/build/a10_dual': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/allen/ros2_ws/src/a10_dual -DCMAKE_INSTALL_PREFIX=/home/allen/ros2_ws/install/a10_dual
-Invoked command in '/home/allen/ros2_ws/build/a10_dual' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/allen/ros2_ws/src/a10_dual -DCMAKE_INSTALL_PREFIX=/home/allen/ros2_ws/install/a10_dual

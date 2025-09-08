@@ -1,9 +1,0 @@
-[35m[1mConsolidate compiler generated dependencies of target a10_dual[0m
-[ 12%] [32mBuilding CXX object CMakeFiles/a10_dual.dir/src/movel.cpp.o[0m
-[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:[m[K In member function ‘[01m[Kvirtual void my_cmd::MoveLL::prepareNrt()[m[K’:
-[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:101:23:[m[K [01;31m[Kerror: [m[Kreturn-statement with a value, in function returning ‘[01m[Kvoid[m[K’ [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
-  101 |          return [01;31m[K30000 - count()[m[K;
-      |                 [01;31m[K~~~~~~^~~~~~~~~[m[K
-gmake[2]: *** [CMakeFiles/a10_dual.dir/build.make:160：CMakeFiles/a10_dual.dir/src/movel.cpp.o] 错误 1
-gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/a10_dual.dir/all] 错误 2
-gmake: *** [Makefile:146：all] 错误 2

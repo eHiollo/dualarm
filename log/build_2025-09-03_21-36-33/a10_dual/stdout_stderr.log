@@ -1,9 +1,0 @@
-[35m[1mConsolidate compiler generated dependencies of target a10_dual[0m
-[ 12%] [32mBuilding CXX object CMakeFiles/a10_dual.dir/src/movel.cpp.o[0m
-[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:[m[K In member function ‘[01m[Kvirtual int my_cmd::MoveLL::executeRT()[m[K’:
-[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:111:55:[m[K [01;31m[Kerror: [m[Karray must be initialized with a brace-enclosed initializer
-  111 |                         double arm1_p_dump[6] = [01;31m[Kimp_->arm1_p[m[K;
-      |                                                 [01;31m[K~~~~~~^~~~~~[m[K
-gmake[2]: *** [CMakeFiles/a10_dual.dir/build.make:160：CMakeFiles/a10_dual.dir/src/movel.cpp.o] 错误 1
-gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/a10_dual.dir/all] 错误 2
-gmake: *** [Makefile:146：all] 错误 2

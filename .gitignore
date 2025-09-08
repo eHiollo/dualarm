@@ -1,0 +1,20 @@
+# ROS2 build/install/log 目录
+build/
+install/
+log/
+
+# CMake 相关文件
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# 临时文件
+*.o
+*.so
+*.a
+*.pyc
+__pycache__/
+
+# VSCode 配置
+.vscode/

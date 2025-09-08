@@ -1,9 +1,0 @@
-/home/allen/ros2_ws/build/dualarm/CMakeFiles/uninstall.dir
-/home/allen/ros2_ws/build/dualarm/CMakeFiles/dualarm_uninstall.dir
-/home/allen/ros2_ws/build/dualarm/CMakeFiles/test.dir
-/home/allen/ros2_ws/build/dualarm/CMakeFiles/edit_cache.dir
-/home/allen/ros2_ws/build/dualarm/CMakeFiles/rebuild_cache.dir
-/home/allen/ros2_ws/build/dualarm/CMakeFiles/list_install_components.dir
-/home/allen/ros2_ws/build/dualarm/CMakeFiles/install.dir
-/home/allen/ros2_ws/build/dualarm/CMakeFiles/install/local.dir
-/home/allen/ros2_ws/build/dualarm/CMakeFiles/install/strip.dir

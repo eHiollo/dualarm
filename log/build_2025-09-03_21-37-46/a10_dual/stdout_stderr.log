@@ -1,9 +1,0 @@
-[35m[1mConsolidate compiler generated dependencies of target a10_dual[0m
-[ 12%] [32mBuilding CXX object CMakeFiles/a10_dual.dir/src/movel.cpp.o[0m
-[ 25%] [32m[1mLinking CXX executable a10_dual[0m
-/usr/bin/ld: CMakeFiles/a10_dual.dir/src/movel.cpp.o: in function `my_cmd::MoveLL::prepareNrt()':
-movel.cpp:(.text+0x6db): undefined reference to `my_cmd::MoveLL::Dis(double const*, double const*)'
-collect2: error: ld returned 1 exit status
-gmake[2]: *** [CMakeFiles/a10_dual.dir/build.make:272：a10_dual] 错误 1
-gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/a10_dual.dir/all] 错误 2
-gmake: *** [Makefile:146：all] 错误 2
