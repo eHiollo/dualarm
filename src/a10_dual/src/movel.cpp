@@ -7,6 +7,17 @@ const double PI = 3.141592653589793;
 
 namespace my_cmd
 {   
+
+    //学习git尝试
+    ////
+
+    //
+    //
+    //
+    //
+    //
+    //
+    //
     struct MoveLL::Imp {
 			//Flag
 			//bool init = false;
