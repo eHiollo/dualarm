@@ -1,0 +1,55 @@
+[0.012s] Invoking command in '/home/allen/ros2_ws/build/a10_dual': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/allen/ros2_ws/build/a10_dual -- -j16 -l16
+[0.045s] [35m[1mConsolidate compiler generated dependencies of target a10_dual[0m
+[0.077s] [ 25%] [32mBuilding CXX object CMakeFiles/a10_dual.dir/src/movel.cpp.o[0m
+[0.077s] [ 25%] [32mBuilding CXX object CMakeFiles/a10_dual.dir/src/aris_node.cpp.o[0m
+[2.904s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:[m[K In member function ‘[01m[Kvirtual void my_cmd::MoveLL::prepareNrt()[m[K’:
+[2.905s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:41:17:[m[K [01;31m[Kerror: [m[K‘[01m[Krobot[m[K’ was not declared in this scope; did you mean ‘[01m[Karis::robot[m[K’?
+[2.905s]    41 |                 [01;31m[Krobot[m[K->x=doubleParam("x");
+[2.905s]       |                 [01;31m[K^~~~~[m[K
+[2.905s]       |                 [32m[Karis::robot[m[K
+[2.905s] In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/robot/robot.hpp:1[m[K,
+[2.905s]                  from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:7[m[K,
+[2.905s]                  from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/server/api.hpp:10[m[K,
+[2.905s]                  from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/server/server.hpp:6[m[K,
+[2.905s]                  from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:6[m[K,
+[2.905s]                  from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+[2.906s]                  from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[2.906s] [01m[K/usr/aris/aris-2.3.10.240826/include/aris/robot/ur.hpp:15:17:[m[K [01;36m[Knote: [m[K‘[01m[Karis::robot[m[K’ declared here
+[2.907s]    15 | namespace aris::[01;36m[Krobot[m[K
+[2.907s]       |                 [01;36m[K^~~~~[m[K
+[2.908s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:[m[K In member function ‘[01m[Kvirtual int my_cmd::MoveLL::executeRT()[m[K’:
+[2.908s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:80:33:[m[K [01;31m[Kerror: [m[Kbase operand of ‘[01m[K->[m[K’ has non-pointer type ‘[01m[Karis::dynamic::Model[m[K’
+[2.908s]    80 |                         model_a1[01;31m[K->[m[KsetOutputPos(robot->target_pos);
+[2.908s]       |                                 [01;31m[K^~[m[K
+[2.908s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:80:48:[m[K [01;31m[Kerror: [m[K‘[01m[Krobot[m[K’ was not declared in this scope; did you mean ‘[01m[Karis::robot[m[K’?
+[2.909s]    80 |                         model_a1->setOutputPos([01;31m[Krobot[m[K->target_pos);
+[2.909s]       |                                                [01;31m[K^~~~~[m[K
+[2.909s]       |                                                [32m[Karis::robot[m[K
+[2.909s] In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/robot/robot.hpp:1[m[K,
+[2.909s]                  from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:7[m[K,
+[2.909s]                  from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/server/api.hpp:10[m[K,
+[2.909s]                  from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/server/server.hpp:6[m[K,
+[2.909s]                  from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:6[m[K,
+[2.909s]                  from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+[2.909s]                  from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[2.909s] [01m[K/usr/aris/aris-2.3.10.240826/include/aris/robot/ur.hpp:15:17:[m[K [01;36m[Knote: [m[K‘[01m[Karis::robot[m[K’ declared here
+[2.910s]    15 | namespace aris::[01;36m[Krobot[m[K
+[2.910s]       |                 [01;36m[K^~~~~[m[K
+[2.910s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:81:37:[m[K [01;31m[Kerror: [m[Kbase operand of ‘[01m[K->[m[K’ has non-pointer type ‘[01m[Karis::dynamic::Model[m[K’
+[2.910s]    81 |                         if (model_a1[01;31m[K->[m[KinverseKinematics())std::cout << "arm1 inverse failed" << std::endl;
+[2.910s]       |                                     [01;31m[K^~[m[K
+[2.910s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:83:33:[m[K [01;31m[Kerror: [m[Kbase operand of ‘[01m[K->[m[K’ has non-pointer type ‘[01m[Karis::dynamic::Model[m[K’
+[2.910s]    83 |                         model_a1[01;31m[K->[m[KgetInputPos(arm1_input_pos);
+[2.910s]       |                                 [01;31m[K^~[m[K
+[2.910s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:87:33:[m[K [01;31m[Kerror: [m[Kbase operand of ‘[01m[K->[m[K’ has non-pointer type ‘[01m[Karis::dynamic::Model[m[K’
+[2.910s]    87 |                         model_a1[01;31m[K->[m[KgetOutputPos(arm1_input_angle);
+[2.910s]       |                                 [01;31m[K^~[m[K
+[2.912s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:87:48:[m[K [01;31m[Kerror: [m[K‘[01m[Karm1_input_angle[m[K’ was not declared in this scope; did you mean ‘[01m[Karm1_input_pos[m[K’?
+[2.912s]    87 |                         model_a1->getOutputPos([01;31m[Karm1_input_angle[m[K);
+[2.912s]       |                                                [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[2.912s]       |                                                [32m[Karm1_input_pos[m[K
+[3.820s] gmake[2]: *** [CMakeFiles/a10_dual.dir/build.make:160：CMakeFiles/a10_dual.dir/src/movel.cpp.o] 错误 1
+[3.820s] gmake[2]: *** 正在等待未完成的任务....
+[6.735s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/a10_dual.dir/all] 错误 2
+[6.736s] gmake: *** [Makefile:146：all] 错误 2
+[6.742s] Invoked command in '/home/allen/ros2_ws/build/a10_dual' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/allen/ros2_ws/build/a10_dual -- -j16 -l16

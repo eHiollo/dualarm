@@ -1,0 +1,6 @@
+Invoking command in '/home/allen/ros2_ws/build/dualarm': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/allen/ros2_ws/src/dualarm -DCMAKE_INSTALL_PREFIX=/home/allen/ros2_ws/install/dualarm
+Invoked command in '/home/allen/ros2_ws/build/dualarm' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/allen/ros2_ws/src/dualarm -DCMAKE_INSTALL_PREFIX=/home/allen/ros2_ws/install/dualarm
+Invoking command in '/home/allen/ros2_ws/build/dualarm': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/allen/ros2_ws/build/dualarm -- -j8 -l8
+Invoked command in '/home/allen/ros2_ws/build/dualarm' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/allen/ros2_ws/build/dualarm -- -j8 -l8
+Invoking command in '/home/allen/ros2_ws/build/dualarm': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/allen/ros2_ws/build/dualarm
+Invoked command in '/home/allen/ros2_ws/build/dualarm' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/allen/ros2_ws/build/dualarm

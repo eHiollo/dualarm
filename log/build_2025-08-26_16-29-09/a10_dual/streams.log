@@ -1,0 +1,18 @@
+[0.020s] Invoking command in '/home/allen/ros2_ws/build/a10_dual': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/allen/ros2_ws/build/a10_dual -- -j8 -l8
+[0.065s] [35m[1mConsolidate compiler generated dependencies of target a10_dual[0m
+[0.082s] [ 12%] [32mBuilding CXX object CMakeFiles/a10_dual.dir/src/main.cpp.o[0m
+[0.082s] [ 25%] [32mBuilding CXX object CMakeFiles/a10_dual.dir/src/aris_node.cpp.o[0m
+[0.295s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/aris_node.cpp:55:7:[m[K [01;31m[Kerror: [m[Kstray ‘[01m[K#[m[K’ in program
+[0.295s]    55 |     );[01;31m[K#[m[Kinclude "aris_node.hpp"
+[0.295s]       |       [01;31m[K^[m[K
+[4.042s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/aris_node.cpp:[m[K In member function ‘[01m[Kvoid ArisNode::initRos2()[m[K’:
+[4.042s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/aris_node.cpp:55:8:[m[K [01;31m[Kerror: [m[K‘[01m[Kinclude[m[K’ was not declared in this scope
+[4.043s]    55 |     );#[01;31m[Kinclude[m[K "aris_node.hpp"
+[4.043s]       |        [01;31m[K^~~~~~~[m[K
+[4.043s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/aris_node.cpp:59:33:[m[K [01;31m[Kerror: [m[Ka function-definition is not allowed here before ‘[01m[K{[m[K’ token
+[4.043s]    59 | int main(int argc, char** argv) [01;31m[K{[m[K
+[4.043s]       |                                 [01;31m[K^[m[K
+[5.801s] gmake[2]: *** [CMakeFiles/a10_dual.dir/build.make:90：CMakeFiles/a10_dual.dir/src/aris_node.cpp.o] 错误 1
+[5.802s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/a10_dual.dir/all] 错误 2
+[5.803s] gmake: *** [Makefile:146：all] 错误 2
+[5.806s] Invoked command in '/home/allen/ros2_ws/build/a10_dual' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/allen/ros2_ws/build/a10_dual -- -j8 -l8

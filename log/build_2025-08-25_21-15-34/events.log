@@ -1,0 +1,448 @@
+[0.000000] (-) TimerEvent: {}
+[0.000233] (a10_dual) JobQueued: {'identifier': 'a10_dual', 'dependencies': OrderedDict()}
+[0.000316] (dualarm) JobQueued: {'identifier': 'dualarm', 'dependencies': OrderedDict()}
+[0.000348] (a10_dual) JobStarted: {'identifier': 'a10_dual'}
+[0.004852] (dualarm) JobStarted: {'identifier': 'dualarm'}
+[0.010646] (a10_dual) JobProgress: {'identifier': 'a10_dual', 'progress': 'cmake'}
+[0.011841] (a10_dual) JobProgress: {'identifier': 'a10_dual', 'progress': 'build'}
+[0.012245] (a10_dual) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/allen/ros2_ws/build/a10_dual', '--', '-j8', '-l8'], 'cwd': '/home/allen/ros2_ws/build/a10_dual', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'allen'), ('LC_TIME', 'zh_CN.UTF-8'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIO_MODULE_DIR', '/home/allen/snap/code/common/.cache/gio-modules'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/snap/code/204/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('GTK_EXE_PREFIX_VSCODE_SNAP_ORIG', ''), ('GDK_BACKEND_VSCODE_SNAP_ORIG', ''), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/aris/aris-2.3.10.240826/lib/release:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/allen'), ('CHROME_DESKTOP', 'code.desktop'), ('LOCPATH_VSCODE_SNAP_ORIG', ''), ('TERM_PROGRAM_VERSION', '1.103.1'), ('DESKTOP_SESSION', 'ubuntu'), ('GTK_PATH', '/snap/code/204/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('XDG_DATA_HOME_VSCODE_SNAP_ORIG', ''), ('GTK_IM_MODULE_FILE', '/home/allen/snap/code/common/.cache/immodules/immodules.cache'), ('GIO_LAUNCHED_DESKTOP_FILE', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_MAIN', '/snap/code/204/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/snap/code/204/usr/share/code/code'), ('MANAGERPID', '1097'), ('SYSTEMD_EXEC_PID', '1265'), ('IM_CONFIG_CHECK_ENV', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '123112'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/allen/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'allen'), ('JOURNAL_STREAM', '8:19871'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('USERNAME', 'allen'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/allen:@/tmp/.ICE-unix/1233,unix/allen:/tmp/.ICE-unix/1233'), ('GTK_EXE_PREFIX', '/snap/code/204/usr'), ('INVOCATION_ID', '2028cd3471314b2db64b8b52e5613b1a'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('BAMF_DESKTOP_FILE_HINT', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/204/usr/lib/locale'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('GIO_MODULE_DIR_VSCODE_SNAP_ORIG', ''), ('XDG_DATA_HOME', '/home/allen/snap/code/204/.local/share'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.NBOTB3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-5e5f8cd320.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/allen/snap/code/204/.local/share/glib-2.0/schemas'), ('AMENT_PREFIX_PATH', '/home/allen/ros2_ws/install/dualarm:/home/allen/ros2_ws/install/a10_dual:/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'Unity'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GTK_PATH_VSCODE_SNAP_ORIG', ''), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG', ''), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/allen/ros2_ws/build/a10_dual'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CLUTTER_IM_MODULE', 'fcitx'), ('XDG_DATA_DIRS', '/home/allen/snap/code/204/.local/share:/home/allen/snap/code/204:/snap/code/204/usr/share:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/allen/ros2_ws/install/dualarm:/home/allen/ros2_ws/install/a10_dual:/opt/ros/humble')]), 'shell': False}
+[0.022226] (dualarm) JobProgress: {'identifier': 'dualarm', 'progress': 'cmake'}
+[0.022289] (dualarm) JobProgress: {'identifier': 'dualarm', 'progress': 'build'}
+[0.022317] (dualarm) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/allen/ros2_ws/build/dualarm', '--', '-j8', '-l8'], 'cwd': '/home/allen/ros2_ws/build/dualarm', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'allen'), ('LC_TIME', 'zh_CN.UTF-8'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIO_MODULE_DIR', '/home/allen/snap/code/common/.cache/gio-modules'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/snap/code/204/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('GTK_EXE_PREFIX_VSCODE_SNAP_ORIG', ''), ('GDK_BACKEND_VSCODE_SNAP_ORIG', ''), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/aris/aris-2.3.10.240826/lib/release:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/allen'), ('CHROME_DESKTOP', 'code.desktop'), ('LOCPATH_VSCODE_SNAP_ORIG', ''), ('TERM_PROGRAM_VERSION', '1.103.1'), ('DESKTOP_SESSION', 'ubuntu'), ('GTK_PATH', '/snap/code/204/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('XDG_DATA_HOME_VSCODE_SNAP_ORIG', ''), ('GTK_IM_MODULE_FILE', '/home/allen/snap/code/common/.cache/immodules/immodules.cache'), ('GIO_LAUNCHED_DESKTOP_FILE', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_MAIN', '/snap/code/204/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/snap/code/204/usr/share/code/code'), ('MANAGERPID', '1097'), ('SYSTEMD_EXEC_PID', '1265'), ('IM_CONFIG_CHECK_ENV', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '123112'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/allen/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'allen'), ('JOURNAL_STREAM', '8:19871'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('USERNAME', 'allen'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/allen:@/tmp/.ICE-unix/1233,unix/allen:/tmp/.ICE-unix/1233'), ('GTK_EXE_PREFIX', '/snap/code/204/usr'), ('INVOCATION_ID', '2028cd3471314b2db64b8b52e5613b1a'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('BAMF_DESKTOP_FILE_HINT', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/204/usr/lib/locale'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('GIO_MODULE_DIR_VSCODE_SNAP_ORIG', ''), ('XDG_DATA_HOME', '/home/allen/snap/code/204/.local/share'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.NBOTB3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-5e5f8cd320.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/allen/snap/code/204/.local/share/glib-2.0/schemas'), ('AMENT_PREFIX_PATH', '/home/allen/ros2_ws/install/dualarm:/home/allen/ros2_ws/install/a10_dual:/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'Unity'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GTK_PATH_VSCODE_SNAP_ORIG', ''), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG', ''), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/allen/ros2_ws/build/dualarm'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CLUTTER_IM_MODULE', 'fcitx'), ('XDG_DATA_DIRS', '/home/allen/snap/code/204/.local/share:/home/allen/snap/code/204:/snap/code/204/usr/share:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/allen/ros2_ws/install/dualarm:/home/allen/ros2_ws/install/a10_dual:/opt/ros/humble')]), 'shell': False}
+[0.067549] (dualarm) CommandEnded: {'returncode': 0}
+[0.069135] (dualarm) JobProgress: {'identifier': 'dualarm', 'progress': 'install'}
+[0.076917] (a10_dual) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target a10_dual\x1b[0m\n'}
+[0.080823] (dualarm) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/allen/ros2_ws/build/dualarm'], 'cwd': '/home/allen/ros2_ws/build/dualarm', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'allen'), ('LC_TIME', 'zh_CN.UTF-8'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIO_MODULE_DIR', '/home/allen/snap/code/common/.cache/gio-modules'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/snap/code/204/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('GTK_EXE_PREFIX_VSCODE_SNAP_ORIG', ''), ('GDK_BACKEND_VSCODE_SNAP_ORIG', ''), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/aris/aris-2.3.10.240826/lib/release:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/allen'), ('CHROME_DESKTOP', 'code.desktop'), ('LOCPATH_VSCODE_SNAP_ORIG', ''), ('TERM_PROGRAM_VERSION', '1.103.1'), ('DESKTOP_SESSION', 'ubuntu'), ('GTK_PATH', '/snap/code/204/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('XDG_DATA_HOME_VSCODE_SNAP_ORIG', ''), ('GTK_IM_MODULE_FILE', '/home/allen/snap/code/common/.cache/immodules/immodules.cache'), ('GIO_LAUNCHED_DESKTOP_FILE', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_MAIN', '/snap/code/204/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/snap/code/204/usr/share/code/code'), ('MANAGERPID', '1097'), ('SYSTEMD_EXEC_PID', '1265'), ('IM_CONFIG_CHECK_ENV', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '123112'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/allen/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'allen'), ('JOURNAL_STREAM', '8:19871'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('USERNAME', 'allen'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/allen:@/tmp/.ICE-unix/1233,unix/allen:/tmp/.ICE-unix/1233'), ('GTK_EXE_PREFIX', '/snap/code/204/usr'), ('INVOCATION_ID', '2028cd3471314b2db64b8b52e5613b1a'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('BAMF_DESKTOP_FILE_HINT', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/204/usr/lib/locale'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('GIO_MODULE_DIR_VSCODE_SNAP_ORIG', ''), ('XDG_DATA_HOME', '/home/allen/snap/code/204/.local/share'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.NBOTB3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-5e5f8cd320.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/allen/snap/code/204/.local/share/glib-2.0/schemas'), ('AMENT_PREFIX_PATH', '/home/allen/ros2_ws/install/dualarm:/home/allen/ros2_ws/install/a10_dual:/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'Unity'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GTK_PATH_VSCODE_SNAP_ORIG', ''), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG', ''), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/allen/ros2_ws/build/dualarm'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CLUTTER_IM_MODULE', 'fcitx'), ('XDG_DATA_DIRS', '/home/allen/snap/code/204/.local/share:/home/allen/snap/code/204:/snap/code/204/usr/share:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/allen/ros2_ws/install/dualarm:/home/allen/ros2_ws/install/a10_dual:/opt/ros/humble')]), 'shell': False}
+[0.087241] (dualarm) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.088237] (dualarm) StdoutLine: {'line': b'-- Up-to-date: /home/allen/ros2_ws/install/dualarm/share/dualarm/launch\n'}
+[0.088367] (dualarm) StdoutLine: {'line': b'-- Up-to-date: /home/allen/ros2_ws/install/dualarm/share/dualarm/launch/gazebo.launch\n'}
+[0.088469] (dualarm) StdoutLine: {'line': b'-- Up-to-date: /home/allen/ros2_ws/install/dualarm/share/dualarm/launch/display.launch.py\n'}
+[0.088566] (dualarm) StdoutLine: {'line': b'-- Up-to-date: /home/allen/ros2_ws/install/dualarm/share/dualarm/rviz\n'}
+[0.088636] (dualarm) StdoutLine: {'line': b'-- Up-to-date: /home/allen/ros2_ws/install/dualarm/share/dualarm/rviz/rviz_config.rviz\n'}
+[0.088713] (dualarm) StdoutLine: {'line': b'-- Up-to-date: /home/allen/ros2_ws/install/dualarm/share/dualarm/urdf\n'}
+[0.088747] (dualarm) StdoutLine: {'line': b'-- Up-to-date: /home/allen/ros2_ws/install/dualarm/share/dualarm/urdf/dualarm.urdf\n'}
+[0.088777] (dualarm) StdoutLine: {'line': b'-- Up-to-date: /home/allen/ros2_ws/install/dualarm/share/dualarm/meshes\n'}
+[0.088806] (dualarm) StdoutLine: {'line': b'-- Up-to-date: /home/allen/ros2_ws/install/dualarm/share/dualarm/meshes/Arm2_link2.STL\n'}
+[0.088835] (dualarm) StdoutLine: {'line': b'-- Up-to-date: /home/allen/ros2_ws/install/dualarm/share/dualarm/meshes/Arm2_link4.STL\n'}
+[0.088864] (dualarm) StdoutLine: {'line': b'-- Up-to-date: /home/allen/ros2_ws/install/dualarm/share/dualarm/meshes/Arm2_ee.STL\n'}
+[0.088893] (dualarm) StdoutLine: {'line': b'-- Up-to-date: /home/allen/ros2_ws/install/dualarm/share/dualarm/meshes/Arm1_link5.STL\n'}
+[0.088924] (dualarm) StdoutLine: {'line': b'-- Up-to-date: /home/allen/ros2_ws/install/dualarm/share/dualarm/meshes/Arm2_link5.STL\n'}
+[0.088951] (dualarm) StdoutLine: {'line': b'-- Up-to-date: /home/allen/ros2_ws/install/dualarm/share/dualarm/meshes/Arm1_link3.STL\n'}
+[0.088979] (dualarm) StdoutLine: {'line': b'-- Up-to-date: /home/allen/ros2_ws/install/dualarm/share/dualarm/meshes/Arm1_link2.STL\n'}
+[0.089006] (dualarm) StdoutLine: {'line': b'-- Up-to-date: /home/allen/ros2_ws/install/dualarm/share/dualarm/meshes/Arm2_link1.STL\n'}
+[0.089034] (dualarm) StdoutLine: {'line': b'-- Up-to-date: /home/allen/ros2_ws/install/dualarm/share/dualarm/meshes/Arm1_link4.STL\n'}
+[0.089062] (dualarm) StdoutLine: {'line': b'-- Up-to-date: /home/allen/ros2_ws/install/dualarm/share/dualarm/meshes/Arm2_link3.STL\n'}
+[0.089090] (dualarm) StdoutLine: {'line': b'-- Up-to-date: /home/allen/ros2_ws/install/dualarm/share/dualarm/meshes/Arm1_ee.STL\n'}
+[0.089117] (dualarm) StdoutLine: {'line': b'-- Up-to-date: /home/allen/ros2_ws/install/dualarm/share/dualarm/meshes/Arm2_link6.STL\n'}
+[0.089144] (dualarm) StdoutLine: {'line': b'-- Up-to-date: /home/allen/ros2_ws/install/dualarm/share/dualarm/meshes/Arm1_link6.STL\n'}
+[0.089172] (dualarm) StdoutLine: {'line': b'-- Up-to-date: /home/allen/ros2_ws/install/dualarm/share/dualarm/meshes/Arm1_link1.STL\n'}
+[0.089199] (dualarm) StdoutLine: {'line': b'-- Up-to-date: /home/allen/ros2_ws/install/dualarm/share/dualarm/meshes/base_link.STL\n'}
+[0.097217] (dualarm) StdoutLine: {'line': b'-- Up-to-date: /home/allen/ros2_ws/install/dualarm/share/ament_index/resource_index/package_run_dependencies/dualarm\n'}
+[0.098320] (dualarm) StdoutLine: {'line': b'-- Up-to-date: /home/allen/ros2_ws/install/dualarm/share/ament_index/resource_index/parent_prefix_path/dualarm\n'}
+[0.098412] (dualarm) StdoutLine: {'line': b'-- Up-to-date: /home/allen/ros2_ws/install/dualarm/share/dualarm/environment/ament_prefix_path.sh\n'}
+[0.098488] (dualarm) StdoutLine: {'line': b'-- Up-to-date: /home/allen/ros2_ws/install/dualarm/share/dualarm/environment/ament_prefix_path.dsv\n'}
+[0.098743] (dualarm) StdoutLine: {'line': b'-- Up-to-date: /home/allen/ros2_ws/install/dualarm/share/dualarm/environment/path.sh\n'}
+[0.098844] (-) TimerEvent: {}
+[0.099278] (dualarm) StdoutLine: {'line': b'-- Up-to-date: /home/allen/ros2_ws/install/dualarm/share/dualarm/environment/path.dsv\n'}
+[0.099387] (dualarm) StdoutLine: {'line': b'-- Up-to-date: /home/allen/ros2_ws/install/dualarm/share/dualarm/local_setup.bash\n'}
+[0.099459] (dualarm) StdoutLine: {'line': b'-- Up-to-date: /home/allen/ros2_ws/install/dualarm/share/dualarm/local_setup.sh\n'}
+[0.099544] (dualarm) StdoutLine: {'line': b'-- Up-to-date: /home/allen/ros2_ws/install/dualarm/share/dualarm/local_setup.zsh\n'}
+[0.099615] (dualarm) StdoutLine: {'line': b'-- Up-to-date: /home/allen/ros2_ws/install/dualarm/share/dualarm/local_setup.dsv\n'}
+[0.099684] (dualarm) StdoutLine: {'line': b'-- Installing: /home/allen/ros2_ws/install/dualarm/share/dualarm/package.dsv\n'}
+[0.099948] (dualarm) StdoutLine: {'line': b'-- Up-to-date: /home/allen/ros2_ws/install/dualarm/share/ament_index/resource_index/packages/dualarm\n'}
+[0.100109] (dualarm) StdoutLine: {'line': b'-- Up-to-date: /home/allen/ros2_ws/install/dualarm/share/dualarm/cmake/dualarmConfig.cmake\n'}
+[0.100213] (dualarm) StdoutLine: {'line': b'-- Up-to-date: /home/allen/ros2_ws/install/dualarm/share/dualarm/cmake/dualarmConfig-version.cmake\n'}
+[0.100491] (dualarm) StdoutLine: {'line': b'-- Up-to-date: /home/allen/ros2_ws/install/dualarm/share/dualarm/package.xml\n'}
+[0.102390] (a10_dual) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding CXX object CMakeFiles/a10_dual.dir/src/movel.cpp.o\x1b[0m\n'}
+[0.102549] (dualarm) CommandEnded: {'returncode': 0}
+[0.125504] (dualarm) JobEnded: {'identifier': 'dualarm', 'rc': 0}
+[0.202417] (-) TimerEvent: {}
+[0.232593] (a10_dual) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1\x1b[m\x1b[K:\n'}
+[0.232857] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:1:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kunterminated #ifndef\n'}
+[0.232948] (a10_dual) StderrLine: {'line': b'    1 | #ifndef MOVEL_HPP_\n'}
+[0.233026] (a10_dual) StderrLine: {'line': b'      | \n'}
+[0.302856] (-) TimerEvent: {}
+[0.404065] (-) TimerEvent: {}
+[0.504731] (-) TimerEvent: {}
+[0.614493] (-) TimerEvent: {}
+[0.715512] (-) TimerEvent: {}
+[0.816199] (-) TimerEvent: {}
+[0.917131] (-) TimerEvent: {}
+[1.018282] (-) TimerEvent: {}
+[1.119120] (-) TimerEvent: {}
+[1.220168] (-) TimerEvent: {}
+[1.320899] (-) TimerEvent: {}
+[1.421626] (-) TimerEvent: {}
+[1.522315] (-) TimerEvent: {}
+[1.560558] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual void my_cmd::MoveL::prepareNrt()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[1.560895] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:12:45:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno matching function for call to \xe2\x80\x98\x1b[01m\x1b[Kstd::__cxx11::basic_stringstream<char>::basic_stringstream(const mapped_type&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.560993] (a10_dual) StderrLine: {'line': b'   12 |     std::stringstream ss(cmdParams().at("p")\x1b[01;31m\x1b[K)\x1b[m\x1b[K;\n'}
+[1.561071] (a10_dual) StderrLine: {'line': b'      |                                             \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[1.562429] (a10_dual) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/bits/quoted_string.h:38\x1b[m\x1b[K,\n'}
+[1.562513] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/include/c++/11/iomanip:45\x1b[m\x1b[K,\n'}
+[1.562584] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/core/log.hpp:7\x1b[m\x1b[K,\n'}
+[1.562652] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/core/object.hpp:11\x1b[m\x1b[K,\n'}
+[1.562719] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/core/core.hpp:5\x1b[m\x1b[K,\n'}
+[1.563481] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:1\x1b[m\x1b[K,\n'}
+[1.563550] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5\x1b[m\x1b[K,\n'}
+[1.563616] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1\x1b[m\x1b[K:\n'}
+[1.564275] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/sstream:1060:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Kstd::__cxx11::basic_stringstream<_CharT, _Traits, _Alloc>::basic_stringstream(std::__cxx11::basic_stringstream<_CharT, _Traits, _Alloc>&&) [with _CharT = char; _Traits = std::char_traits<char>; _Alloc = std::allocator<char>]\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.564490] (a10_dual) StderrLine: {'line': b' 1060 |       \x1b[01;36m\x1b[Kbasic_stringstream\x1b[m\x1b[K(basic_stringstream&& __rhs)\n'}
+[1.564872] (a10_dual) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.565020] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/sstream:1060:47:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  no known conversion for argument 1 from \xe2\x80\x98\x1b[01m\x1b[Kconst mapped_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kconst std::basic_string_view<char>\x1b[m\x1b[K\xe2\x80\x99} to \xe2\x80\x98\x1b[01m\x1b[Kstd::__cxx11::basic_stringstream<char>&&\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.565172] (a10_dual) StderrLine: {'line': b' 1060 |       basic_stringstream(\x1b[01;36m\x1b[Kbasic_stringstream&& __rhs\x1b[m\x1b[K)\n'}
+[1.565861] (a10_dual) StderrLine: {'line': b'      |                          \x1b[01;36m\x1b[K~~~~~~~~~~~~~~~~~~~~~^~~~~\x1b[m\x1b[K\n'}
+[1.565987] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/sstream:1043:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Kstd::__cxx11::basic_stringstream<_CharT, _Traits, _Alloc>::basic_stringstream(const __string_type&, std::ios_base::openmode) [with _CharT = char; _Traits = std::char_traits<char>; _Alloc = std::allocator<char>; std::__cxx11::basic_stringstream<_CharT, _Traits, _Alloc>::__string_type = std::__cxx11::basic_string<char>; std::ios_base::openmode = std::ios_base::openmode]\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.566094] (a10_dual) StderrLine: {'line': b' 1043 |       \x1b[01;36m\x1b[Kbasic_stringstream\x1b[m\x1b[K(const __string_type& __str,\n'}
+[1.566165] (a10_dual) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.566880] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/sstream:1043:47:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  no known conversion for argument 1 from \xe2\x80\x98\x1b[01m\x1b[Kconst mapped_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kconst std::basic_string_view<char>\x1b[m\x1b[K\xe2\x80\x99} to \xe2\x80\x98\x1b[01m\x1b[Kconst __string_type&\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kconst std::__cxx11::basic_string<char>&\x1b[m\x1b[K\xe2\x80\x99}\n'}
+[1.566965] (a10_dual) StderrLine: {'line': b' 1043 |       basic_stringstream(\x1b[01;36m\x1b[Kconst __string_type& __str\x1b[m\x1b[K,\n'}
+[1.567031] (a10_dual) StderrLine: {'line': b'      |                          \x1b[01;36m\x1b[K~~~~~~~~~~~~~~~~~~~~~^~~~~\x1b[m\x1b[K\n'}
+[1.567064] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/sstream:1027:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Kstd::__cxx11::basic_stringstream<_CharT, _Traits, _Alloc>::basic_stringstream(std::ios_base::openmode) [with _CharT = char; _Traits = std::char_traits<char>; _Alloc = std::allocator<char>; std::ios_base::openmode = std::ios_base::openmode]\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.567104] (a10_dual) StderrLine: {'line': b' 1027 |       \x1b[01;36m\x1b[Kbasic_stringstream\x1b[m\x1b[K(ios_base::openmode __m)\n'}
+[1.567133] (a10_dual) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.567161] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/sstream:1027:45:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  no known conversion for argument 1 from \xe2\x80\x98\x1b[01m\x1b[Kconst mapped_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kconst std::basic_string_view<char>\x1b[m\x1b[K\xe2\x80\x99} to \xe2\x80\x98\x1b[01m\x1b[Kstd::ios_base::openmode\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.567198] (a10_dual) StderrLine: {'line': b' 1027 |       basic_stringstream(\x1b[01;36m\x1b[Kios_base::openmode __m\x1b[m\x1b[K)\n'}
+[1.567225] (a10_dual) StderrLine: {'line': b'      |                          \x1b[01;36m\x1b[K~~~~~~~~~~~~~~~~~~~^~~\x1b[m\x1b[K\n'}
+[1.567253] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/sstream:1012:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Kstd::__cxx11::basic_stringstream<_CharT, _Traits, _Alloc>::basic_stringstream() [with _CharT = char; _Traits = std::char_traits<char>; _Alloc = std::allocator<char>]\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.567282] (a10_dual) StderrLine: {'line': b' 1012 |       \x1b[01;36m\x1b[Kbasic_stringstream\x1b[m\x1b[K()\n'}
+[1.567310] (a10_dual) StderrLine: {'line': b'      |       \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.567608] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/sstream:1012:7:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  candidate expects 0 arguments, 1 provided\n'}
+[1.567672] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:16:27:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno matching function for call to \xe2\x80\x98\x1b[01m\x1b[Kstod(const mapped_type&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.567706] (a10_dual) StderrLine: {'line': b'   16 |     double vel = \x1b[01;31m\x1b[Kstd::stod(cmdParams().at("v"))\x1b[m\x1b[K;\n'}
+[1.567736] (a10_dual) StderrLine: {'line': b'      |                  \x1b[01;31m\x1b[K~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[1.567765] (a10_dual) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/include/c++/11/string:55\x1b[m\x1b[K,\n'}
+[1.567795] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:4\x1b[m\x1b[K,\n'}
+[1.567827] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1\x1b[m\x1b[K:\n'}
+[1.567856] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/basic_string.h:6649:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Kdouble std::__cxx11::stod(const string&, std::size_t*)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.567886] (a10_dual) StderrLine: {'line': b' 6649 |   \x1b[01;36m\x1b[Kstod\x1b[m\x1b[K(const string& __str, size_t* __idx = 0)\n'}
+[1.567918] (a10_dual) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[1.567947] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/basic_string.h:6649:22:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  no known conversion for argument 1 from \xe2\x80\x98\x1b[01m\x1b[Kconst mapped_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kconst std::basic_string_view<char>\x1b[m\x1b[K\xe2\x80\x99} to \xe2\x80\x98\x1b[01m\x1b[Kconst string&\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kconst std::__cxx11::basic_string<char>&\x1b[m\x1b[K\xe2\x80\x99}\n'}
+[1.567979] (a10_dual) StderrLine: {'line': b' 6649 |   stod(\x1b[01;36m\x1b[Kconst string& __str\x1b[m\x1b[K, size_t* __idx = 0)\n'}
+[1.568406] (a10_dual) StderrLine: {'line': b'      |        \x1b[01;36m\x1b[K~~~~~~~~~~~~~~^~~~~\x1b[m\x1b[K\n'}
+[1.568527] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/basic_string.h:6780:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Kdouble std::__cxx11::stod(const wstring&, std::size_t*)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.568616] (a10_dual) StderrLine: {'line': b' 6780 |   \x1b[01;36m\x1b[Kstod\x1b[m\x1b[K(const wstring& __str, size_t* __idx = 0)\n'}
+[1.568698] (a10_dual) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[1.568788] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/c++/11/bits/basic_string.h:6780:23:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  no known conversion for argument 1 from \xe2\x80\x98\x1b[01m\x1b[Kconst mapped_type\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kconst std::basic_string_view<char>\x1b[m\x1b[K\xe2\x80\x99} to \xe2\x80\x98\x1b[01m\x1b[Kconst wstring&\x1b[m\x1b[K\xe2\x80\x99 {aka \xe2\x80\x98\x1b[01m\x1b[Kconst std::__cxx11::basic_string<wchar_t>&\x1b[m\x1b[K\xe2\x80\x99}\n'}
+[1.569356] (a10_dual) StderrLine: {'line': b' 6780 |   stod(\x1b[01;36m\x1b[Kconst wstring& __str\x1b[m\x1b[K, size_t* __idx = 0)\n'}
+[1.569517] (a10_dual) StderrLine: {'line': b'      |        \x1b[01;36m\x1b[K~~~~~~~~~~~~~~~^~~~~\x1b[m\x1b[K\n'}
+[1.569559] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual int my_cmd::MoveL::executeRT()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[1.569591] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:110:17:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Karis::core::ImpPtr<aris::plan::Plan::Imp> aris::plan::Plan::imp_\x1b[m\x1b[K\xe2\x80\x99 is private within this context\n'}
+[1.569622] (a10_dual) StderrLine: {'line': b'  110 |                 \x1b[01;31m\x1b[Kimp_\x1b[m\x1b[K->m_ = int32Param("model");\n'}
+[1.569650] (a10_dual) StderrLine: {'line': b'      |                 \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[1.569678] (a10_dual) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7\x1b[m\x1b[K,\n'}
+[1.569711] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4\x1b[m\x1b[K,\n'}
+[1.569738] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5\x1b[m\x1b[K,\n'}
+[1.569766] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1\x1b[m\x1b[K:\n'}
+[1.569792] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:197:41:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared private here\n'}
+[1.569820] (a10_dual) StderrLine: {'line': b'  197 |                 aris::core::ImpPtr<Imp> \x1b[01;36m\x1b[Kimp_\x1b[m\x1b[K;\n'}
+[1.569847] (a10_dual) StderrLine: {'line': b'      |                                         \x1b[01;36m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[1.569875] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:110:21:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of incomplete type \xe2\x80\x98\x1b[01m\x1b[Kstruct aris::plan::Plan::Imp\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.569909] (a10_dual) StderrLine: {'line': b'  110 |                 imp_\x1b[01;31m\x1b[K->\x1b[m\x1b[Km_ = int32Param("model");\n'}
+[1.569936] (a10_dual) StderrLine: {'line': b'      |                     \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[1.569963] (a10_dual) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7\x1b[m\x1b[K,\n'}
+[1.569993] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4\x1b[m\x1b[K,\n'}
+[1.570054] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5\x1b[m\x1b[K,\n'}
+[1.570085] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1\x1b[m\x1b[K:\n'}
+[1.570113] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:196:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kforward declaration of \xe2\x80\x98\x1b[01m\x1b[Kstruct aris::plan::Plan::Imp\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.570141] (a10_dual) StderrLine: {'line': b'  196 |                 struct \x1b[01;36m\x1b[KImp\x1b[m\x1b[K;\n'}
+[1.570169] (a10_dual) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[1.570196] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:117:21:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Karis::core::ImpPtr<aris::plan::Plan::Imp> aris::plan::Plan::imp_\x1b[m\x1b[K\xe2\x80\x99 is private within this context\n'}
+[1.570228] (a10_dual) StderrLine: {'line': b'  117 |                 if(!\x1b[01;31m\x1b[Kimp_\x1b[m\x1b[K->init)\n'}
+[1.570255] (a10_dual) StderrLine: {'line': b'      |                     \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[1.570281] (a10_dual) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7\x1b[m\x1b[K,\n'}
+[1.570308] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4\x1b[m\x1b[K,\n'}
+[1.570334] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5\x1b[m\x1b[K,\n'}
+[1.570359] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1\x1b[m\x1b[K:\n'}
+[1.570390] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:197:41:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared private here\n'}
+[1.570417] (a10_dual) StderrLine: {'line': b'  197 |                 aris::core::ImpPtr<Imp> \x1b[01;36m\x1b[Kimp_\x1b[m\x1b[K;\n'}
+[1.570442] (a10_dual) StderrLine: {'line': b'      |                                         \x1b[01;36m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[1.570468] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:117:25:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of incomplete type \xe2\x80\x98\x1b[01m\x1b[Kstruct aris::plan::Plan::Imp\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.570495] (a10_dual) StderrLine: {'line': b'  117 |                 if(!imp_\x1b[01;31m\x1b[K->\x1b[m\x1b[Kinit)\n'}
+[1.571235] (a10_dual) StderrLine: {'line': b'      |                         \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[1.571271] (a10_dual) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7\x1b[m\x1b[K,\n'}
+[1.571300] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4\x1b[m\x1b[K,\n'}
+[1.571328] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5\x1b[m\x1b[K,\n'}
+[1.571357] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1\x1b[m\x1b[K:\n'}
+[1.571385] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:196:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kforward declaration of \xe2\x80\x98\x1b[01m\x1b[Kstruct aris::plan::Plan::Imp\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.571414] (a10_dual) StderrLine: {'line': b'  196 |                 struct \x1b[01;36m\x1b[KImp\x1b[m\x1b[K;\n'}
+[1.571441] (a10_dual) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[1.571467] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:128:33:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Karis::core::ImpPtr<aris::plan::Plan::Imp> aris::plan::Plan::imp_\x1b[m\x1b[K\xe2\x80\x99 is private within this context\n'}
+[1.571495] (a10_dual) StderrLine: {'line': b'  128 |                                 \x1b[01;31m\x1b[Kimp_\x1b[m\x1b[K->init = true;\n'}
+[1.571553] (a10_dual) StderrLine: {'line': b'      |                                 \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[1.571585] (a10_dual) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7\x1b[m\x1b[K,\n'}
+[1.571617] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4\x1b[m\x1b[K,\n'}
+[1.571644] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5\x1b[m\x1b[K,\n'}
+[1.571672] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1\x1b[m\x1b[K:\n'}
+[1.571699] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:197:41:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared private here\n'}
+[1.571728] (a10_dual) StderrLine: {'line': b'  197 |                 aris::core::ImpPtr<Imp> \x1b[01;36m\x1b[Kimp_\x1b[m\x1b[K;\n'}
+[1.571757] (a10_dual) StderrLine: {'line': b'      |                                         \x1b[01;36m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[1.571785] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:128:37:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of incomplete type \xe2\x80\x98\x1b[01m\x1b[Kstruct aris::plan::Plan::Imp\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.571813] (a10_dual) StderrLine: {'line': b'  128 |                                 imp_\x1b[01;31m\x1b[K->\x1b[m\x1b[Kinit = true;\n'}
+[1.572199] (a10_dual) StderrLine: {'line': b'      |                                     \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[1.572328] (a10_dual) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7\x1b[m\x1b[K,\n'}
+[1.572365] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4\x1b[m\x1b[K,\n'}
+[1.572491] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5\x1b[m\x1b[K,\n'}
+[1.572804] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1\x1b[m\x1b[K:\n'}
+[1.572846] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:196:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kforward declaration of \xe2\x80\x98\x1b[01m\x1b[Kstruct aris::plan::Plan::Imp\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.573277] (a10_dual) StderrLine: {'line': b'  196 |                 struct \x1b[01;36m\x1b[KImp\x1b[m\x1b[K;\n'}
+[1.573318] (a10_dual) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[1.573348] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:130:33:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Karis::core::ImpPtr<aris::plan::Plan::Imp> aris::plan::Plan::imp_\x1b[m\x1b[K\xe2\x80\x99 is private within this context\n'}
+[1.573380] (a10_dual) StderrLine: {'line': b'  130 |                                 \x1b[01;31m\x1b[Kimp_\x1b[m\x1b[K->start_count = count();\n'}
+[1.573410] (a10_dual) StderrLine: {'line': b'      |                                 \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[1.573639] (a10_dual) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7\x1b[m\x1b[K,\n'}
+[1.573681] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4\x1b[m\x1b[K,\n'}
+[1.573735] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5\x1b[m\x1b[K,\n'}
+[1.573825] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1\x1b[m\x1b[K:\n'}
+[1.573880] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:197:41:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared private here\n'}
+[1.573914] (a10_dual) StderrLine: {'line': b'  197 |                 aris::core::ImpPtr<Imp> \x1b[01;36m\x1b[Kimp_\x1b[m\x1b[K;\n'}
+[1.573946] (a10_dual) StderrLine: {'line': b'      |                                         \x1b[01;36m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[1.573977] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:130:37:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of incomplete type \xe2\x80\x98\x1b[01m\x1b[Kstruct aris::plan::Plan::Imp\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.574014] (a10_dual) StderrLine: {'line': b'  130 |                                 imp_\x1b[01;31m\x1b[K->\x1b[m\x1b[Kstart_count = count();\n'}
+[1.574069] (a10_dual) StderrLine: {'line': b'      |                                     \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[1.574497] (a10_dual) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7\x1b[m\x1b[K,\n'}
+[1.574557] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4\x1b[m\x1b[K,\n'}
+[1.574588] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5\x1b[m\x1b[K,\n'}
+[1.574618] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1\x1b[m\x1b[K:\n'}
+[1.574646] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:196:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kforward declaration of \xe2\x80\x98\x1b[01m\x1b[Kstruct aris::plan::Plan::Imp\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.574676] (a10_dual) StderrLine: {'line': b'  196 |                 struct \x1b[01;36m\x1b[KImp\x1b[m\x1b[K;\n'}
+[1.574705] (a10_dual) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[1.574734] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:131:36:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Karis::core::ImpPtr<aris::plan::Plan::Imp> aris::plan::Plan::imp_\x1b[m\x1b[K\xe2\x80\x99 is private within this context\n'}
+[1.574763] (a10_dual) StderrLine: {'line': b'  131 |                                 if(\x1b[01;31m\x1b[Kimp_\x1b[m\x1b[K->m_ == 0)\n'}
+[1.574793] (a10_dual) StderrLine: {'line': b'      |                                    \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[1.574824] (a10_dual) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7\x1b[m\x1b[K,\n'}
+[1.574853] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4\x1b[m\x1b[K,\n'}
+[1.574881] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5\x1b[m\x1b[K,\n'}
+[1.574910] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1\x1b[m\x1b[K:\n'}
+[1.574937] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:197:41:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared private here\n'}
+[1.574965] (a10_dual) StderrLine: {'line': b'  197 |                 aris::core::ImpPtr<Imp> \x1b[01;36m\x1b[Kimp_\x1b[m\x1b[K;\n'}
+[1.574993] (a10_dual) StderrLine: {'line': b'      |                                         \x1b[01;36m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[1.575020] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:131:40:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of incomplete type \xe2\x80\x98\x1b[01m\x1b[Kstruct aris::plan::Plan::Imp\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.575048] (a10_dual) StderrLine: {'line': b'  131 |                                 if(imp_\x1b[01;31m\x1b[K->\x1b[m\x1b[Km_ == 0)\n'}
+[1.575076] (a10_dual) StderrLine: {'line': b'      |                                        \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[1.575103] (a10_dual) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7\x1b[m\x1b[K,\n'}
+[1.575131] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4\x1b[m\x1b[K,\n'}
+[1.575159] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5\x1b[m\x1b[K,\n'}
+[1.575188] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1\x1b[m\x1b[K:\n'}
+[1.575218] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:196:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kforward declaration of \xe2\x80\x98\x1b[01m\x1b[Kstruct aris::plan::Plan::Imp\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.575249] (a10_dual) StderrLine: {'line': b'  196 |                 struct \x1b[01;36m\x1b[KImp\x1b[m\x1b[K;\n'}
+[1.575277] (a10_dual) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[1.575306] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:135:51:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Karis::core::ImpPtr<aris::plan::Plan::Imp> aris::plan::Plan::imp_\x1b[m\x1b[K\xe2\x80\x99 is private within this context\n'}
+[1.575334] (a10_dual) StderrLine: {'line': b'  135 |                                         eeA1.getP(\x1b[01;31m\x1b[Kimp_\x1b[m\x1b[K->init_pos);\n'}
+[1.575363] (a10_dual) StderrLine: {'line': b'      |                                                   \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[1.575390] (a10_dual) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7\x1b[m\x1b[K,\n'}
+[1.575418] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4\x1b[m\x1b[K,\n'}
+[1.575445] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5\x1b[m\x1b[K,\n'}
+[1.575472] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1\x1b[m\x1b[K:\n'}
+[1.575499] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:197:41:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared private here\n'}
+[1.575527] (a10_dual) StderrLine: {'line': b'  197 |                 aris::core::ImpPtr<Imp> \x1b[01;36m\x1b[Kimp_\x1b[m\x1b[K;\n'}
+[1.575553] (a10_dual) StderrLine: {'line': b'      |                                         \x1b[01;36m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[1.575580] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:135:55:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of incomplete type \xe2\x80\x98\x1b[01m\x1b[Kstruct aris::plan::Plan::Imp\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.575609] (a10_dual) StderrLine: {'line': b'  135 |                                         eeA1.getP(imp_\x1b[01;31m\x1b[K->\x1b[m\x1b[Kinit_pos);\n'}
+[1.575640] (a10_dual) StderrLine: {'line': b'      |                                                       \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[1.575667] (a10_dual) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7\x1b[m\x1b[K,\n'}
+[1.575695] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4\x1b[m\x1b[K,\n'}
+[1.575723] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5\x1b[m\x1b[K,\n'}
+[1.575751] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1\x1b[m\x1b[K:\n'}
+[1.575778] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:196:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kforward declaration of \xe2\x80\x98\x1b[01m\x1b[Kstruct aris::plan::Plan::Imp\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.575805] (a10_dual) StderrLine: {'line': b'  196 |                 struct \x1b[01;36m\x1b[KImp\x1b[m\x1b[K;\n'}
+[1.575833] (a10_dual) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[1.575862] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:137:41:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Karis::core::ImpPtr<aris::plan::Plan::Imp> aris::plan::Plan::imp_\x1b[m\x1b[K\xe2\x80\x99 is private within this context\n'}
+[1.575893] (a10_dual) StderrLine: {'line': b'  137 |                                 else if(\x1b[01;31m\x1b[Kimp_\x1b[m\x1b[K->m_ == 1)\n'}
+[1.575921] (a10_dual) StderrLine: {'line': b'      |                                         \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[1.575950] (a10_dual) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7\x1b[m\x1b[K,\n'}
+[1.575984] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4\x1b[m\x1b[K,\n'}
+[1.576017] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5\x1b[m\x1b[K,\n'}
+[1.576047] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1\x1b[m\x1b[K:\n'}
+[1.576079] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:197:41:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared private here\n'}
+[1.576113] (a10_dual) StderrLine: {'line': b'  197 |                 aris::core::ImpPtr<Imp> \x1b[01;36m\x1b[Kimp_\x1b[m\x1b[K;\n'}
+[1.576145] (a10_dual) StderrLine: {'line': b'      |                                         \x1b[01;36m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[1.576177] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:137:45:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of incomplete type \xe2\x80\x98\x1b[01m\x1b[Kstruct aris::plan::Plan::Imp\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.577035] (a10_dual) StderrLine: {'line': b'  137 |                                 else if(imp_\x1b[01;31m\x1b[K->\x1b[m\x1b[Km_ == 1)\n'}
+[1.577160] (a10_dual) StderrLine: {'line': b'      |                                             \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[1.577197] (a10_dual) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7\x1b[m\x1b[K,\n'}
+[1.577227] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4\x1b[m\x1b[K,\n'}
+[1.577256] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5\x1b[m\x1b[K,\n'}
+[1.577284] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1\x1b[m\x1b[K:\n'}
+[1.577312] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:196:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kforward declaration of \xe2\x80\x98\x1b[01m\x1b[Kstruct aris::plan::Plan::Imp\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.577341] (a10_dual) StderrLine: {'line': b'  196 |                 struct \x1b[01;36m\x1b[KImp\x1b[m\x1b[K;\n'}
+[1.577369] (a10_dual) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[1.577396] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:141:51:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Karis::core::ImpPtr<aris::plan::Plan::Imp> aris::plan::Plan::imp_\x1b[m\x1b[K\xe2\x80\x99 is private within this context\n'}
+[1.577435] (a10_dual) StderrLine: {'line': b'  141 |                                         eeA2.getP(\x1b[01;31m\x1b[Kimp_\x1b[m\x1b[K->init_pos);\n'}
+[1.577462] (a10_dual) StderrLine: {'line': b'      |                                                   \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[1.577494] (a10_dual) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7\x1b[m\x1b[K,\n'}
+[1.577523] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4\x1b[m\x1b[K,\n'}
+[1.577553] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5\x1b[m\x1b[K,\n'}
+[1.577581] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1\x1b[m\x1b[K:\n'}
+[1.577608] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:197:41:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared private here\n'}
+[1.577636] (a10_dual) StderrLine: {'line': b'  197 |                 aris::core::ImpPtr<Imp> \x1b[01;36m\x1b[Kimp_\x1b[m\x1b[K;\n'}
+[1.577663] (a10_dual) StderrLine: {'line': b'      |                                         \x1b[01;36m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[1.577691] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:141:55:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of incomplete type \xe2\x80\x98\x1b[01m\x1b[Kstruct aris::plan::Plan::Imp\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.577720] (a10_dual) StderrLine: {'line': b'  141 |                                         eeA2.getP(imp_\x1b[01;31m\x1b[K->\x1b[m\x1b[Kinit_pos);\n'}
+[1.577748] (a10_dual) StderrLine: {'line': b'      |                                                       \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[1.577776] (a10_dual) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7\x1b[m\x1b[K,\n'}
+[1.577803] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4\x1b[m\x1b[K,\n'}
+[1.577830] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5\x1b[m\x1b[K,\n'}
+[1.577857] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1\x1b[m\x1b[K:\n'}
+[1.577883] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:196:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kforward declaration of \xe2\x80\x98\x1b[01m\x1b[Kstruct aris::plan::Plan::Imp\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.577911] (a10_dual) StderrLine: {'line': b'  196 |                 struct \x1b[01;36m\x1b[KImp\x1b[m\x1b[K;\n'}
+[1.577940] (a10_dual) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[1.577969] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:153:51:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Karis::core::ImpPtr<aris::plan::Plan::Imp> aris::plan::Plan::imp_\x1b[m\x1b[K\xe2\x80\x99 is private within this context\n'}
+[1.577997] (a10_dual) StderrLine: {'line': b'  153 |                         current_count = count() - \x1b[01;31m\x1b[Kimp_\x1b[m\x1b[K->start_count;\n'}
+[1.578024] (a10_dual) StderrLine: {'line': b'      |                                                   \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[1.578051] (a10_dual) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7\x1b[m\x1b[K,\n'}
+[1.578078] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4\x1b[m\x1b[K,\n'}
+[1.578104] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5\x1b[m\x1b[K,\n'}
+[1.578131] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1\x1b[m\x1b[K:\n'}
+[1.578157] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:197:41:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared private here\n'}
+[1.578184] (a10_dual) StderrLine: {'line': b'  197 |                 aris::core::ImpPtr<Imp> \x1b[01;36m\x1b[Kimp_\x1b[m\x1b[K;\n'}
+[1.578211] (a10_dual) StderrLine: {'line': b'      |                                         \x1b[01;36m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[1.578239] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:153:55:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of incomplete type \xe2\x80\x98\x1b[01m\x1b[Kstruct aris::plan::Plan::Imp\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.578267] (a10_dual) StderrLine: {'line': b'  153 |                         current_count = count() - imp_\x1b[01;31m\x1b[K->\x1b[m\x1b[Kstart_count;\n'}
+[1.578294] (a10_dual) StderrLine: {'line': b'      |                                                       \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[1.578328] (a10_dual) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7\x1b[m\x1b[K,\n'}
+[1.578355] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4\x1b[m\x1b[K,\n'}
+[1.578382] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5\x1b[m\x1b[K,\n'}
+[1.578409] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1\x1b[m\x1b[K:\n'}
+[1.578437] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:196:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kforward declaration of \xe2\x80\x98\x1b[01m\x1b[Kstruct aris::plan::Plan::Imp\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.578466] (a10_dual) StderrLine: {'line': b'  196 |                 struct \x1b[01;36m\x1b[KImp\x1b[m\x1b[K;\n'}
+[1.578494] (a10_dual) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[1.578522] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:155:25:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KTCurve\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[1.578552] (a10_dual) StderrLine: {'line': b'  155 |                         \x1b[01;31m\x1b[KTCurve\x1b[m\x1b[K c1(0.01,0.008,0.02);\n'}
+[1.578583] (a10_dual) StderrLine: {'line': b'      |                         \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[1.578610] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:156:25:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kc1\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Ky1\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[1.578640] (a10_dual) StderrLine: {'line': b'  156 |                         \x1b[01;31m\x1b[Kc1\x1b[m\x1b[K.getCurveParam();\n'}
+[1.578666] (a10_dual) StderrLine: {'line': b'      |                         \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[1.578692] (a10_dual) StderrLine: {'line': b'      |                         \x1b[32m\x1b[Ky1\x1b[m\x1b[K\n'}
+[1.578718] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:160:35:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Karis::core::ImpPtr<aris::plan::Plan::Imp> aris::plan::Plan::imp_\x1b[m\x1b[K\xe2\x80\x99 is private within this context\n'}
+[1.578745] (a10_dual) StderrLine: {'line': b'  160 |                         std::copy(\x1b[01;31m\x1b[Kimp_\x1b[m\x1b[K->init_pos, imp_->init_pos + 6, target_pos);\n'}
+[1.578771] (a10_dual) StderrLine: {'line': b'      |                                   \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[1.578798] (a10_dual) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7\x1b[m\x1b[K,\n'}
+[1.578824] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4\x1b[m\x1b[K,\n'}
+[1.578850] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5\x1b[m\x1b[K,\n'}
+[1.578876] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1\x1b[m\x1b[K:\n'}
+[1.578903] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:197:41:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared private here\n'}
+[1.578931] (a10_dual) StderrLine: {'line': b'  197 |                 aris::core::ImpPtr<Imp> \x1b[01;36m\x1b[Kimp_\x1b[m\x1b[K;\n'}
+[1.578957] (a10_dual) StderrLine: {'line': b'      |                                         \x1b[01;36m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[1.578983] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:160:39:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of incomplete type \xe2\x80\x98\x1b[01m\x1b[Kstruct aris::plan::Plan::Imp\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.579011] (a10_dual) StderrLine: {'line': b'  160 |                         std::copy(imp_\x1b[01;31m\x1b[K->\x1b[m\x1b[Kinit_pos, imp_->init_pos + 6, target_pos);\n'}
+[1.579038] (a10_dual) StderrLine: {'line': b'      |                                       \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[1.579064] (a10_dual) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7\x1b[m\x1b[K,\n'}
+[1.579090] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4\x1b[m\x1b[K,\n'}
+[1.579116] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5\x1b[m\x1b[K,\n'}
+[1.579142] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1\x1b[m\x1b[K:\n'}
+[1.579169] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:196:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kforward declaration of \xe2\x80\x98\x1b[01m\x1b[Kstruct aris::plan::Plan::Imp\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.579196] (a10_dual) StderrLine: {'line': b'  196 |                 struct \x1b[01;36m\x1b[KImp\x1b[m\x1b[K;\n'}
+[1.579222] (a10_dual) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[1.579249] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:160:51:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Karis::core::ImpPtr<aris::plan::Plan::Imp> aris::plan::Plan::imp_\x1b[m\x1b[K\xe2\x80\x99 is private within this context\n'}
+[1.579276] (a10_dual) StderrLine: {'line': b'  160 |                         std::copy(imp_->init_pos, \x1b[01;31m\x1b[Kimp_\x1b[m\x1b[K->init_pos + 6, target_pos);\n'}
+[1.579302] (a10_dual) StderrLine: {'line': b'      |                                                   \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[1.579329] (a10_dual) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7\x1b[m\x1b[K,\n'}
+[1.579355] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4\x1b[m\x1b[K,\n'}
+[1.579383] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5\x1b[m\x1b[K,\n'}
+[1.579409] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1\x1b[m\x1b[K:\n'}
+[1.579435] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:197:41:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared private here\n'}
+[1.579462] (a10_dual) StderrLine: {'line': b'  197 |                 aris::core::ImpPtr<Imp> \x1b[01;36m\x1b[Kimp_\x1b[m\x1b[K;\n'}
+[1.579489] (a10_dual) StderrLine: {'line': b'      |                                         \x1b[01;36m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[1.579515] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:160:55:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of incomplete type \xe2\x80\x98\x1b[01m\x1b[Kstruct aris::plan::Plan::Imp\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.579542] (a10_dual) StderrLine: {'line': b'  160 |                         std::copy(imp_->init_pos, imp_\x1b[01;31m\x1b[K->\x1b[m\x1b[Kinit_pos + 6, target_pos);\n'}
+[1.579570] (a10_dual) StderrLine: {'line': b'      |                                                       \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[1.579597] (a10_dual) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7\x1b[m\x1b[K,\n'}
+[1.579623] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4\x1b[m\x1b[K,\n'}
+[1.579649] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5\x1b[m\x1b[K,\n'}
+[1.579677] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1\x1b[m\x1b[K:\n'}
+[1.579707] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:196:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kforward declaration of \xe2\x80\x98\x1b[01m\x1b[Kstruct aris::plan::Plan::Imp\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.579735] (a10_dual) StderrLine: {'line': b'  196 |                 struct \x1b[01;36m\x1b[KImp\x1b[m\x1b[K;\n'}
+[1.579762] (a10_dual) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[1.579789] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:167:28:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Karis::core::ImpPtr<aris::plan::Plan::Imp> aris::plan::Plan::imp_\x1b[m\x1b[K\xe2\x80\x99 is private within this context\n'}
+[1.579817] (a10_dual) StderrLine: {'line': b'  167 |                         if(\x1b[01;31m\x1b[Kimp_\x1b[m\x1b[K->m_ == 0)\n'}
+[1.579844] (a10_dual) StderrLine: {'line': b'      |                            \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[1.579872] (a10_dual) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7\x1b[m\x1b[K,\n'}
+[1.579900] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4\x1b[m\x1b[K,\n'}
+[1.579927] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5\x1b[m\x1b[K,\n'}
+[1.579954] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1\x1b[m\x1b[K:\n'}
+[1.579983] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:197:41:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared private here\n'}
+[1.580011] (a10_dual) StderrLine: {'line': b'  197 |                 aris::core::ImpPtr<Imp> \x1b[01;36m\x1b[Kimp_\x1b[m\x1b[K;\n'}
+[1.580040] (a10_dual) StderrLine: {'line': b'      |                                         \x1b[01;36m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[1.580069] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:167:32:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of incomplete type \xe2\x80\x98\x1b[01m\x1b[Kstruct aris::plan::Plan::Imp\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.580098] (a10_dual) StderrLine: {'line': b'  167 |                         if(imp_\x1b[01;31m\x1b[K->\x1b[m\x1b[Km_ == 0)\n'}
+[1.580128] (a10_dual) StderrLine: {'line': b'      |                                \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[1.580157] (a10_dual) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7\x1b[m\x1b[K,\n'}
+[1.580185] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4\x1b[m\x1b[K,\n'}
+[1.580213] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5\x1b[m\x1b[K,\n'}
+[1.580241] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1\x1b[m\x1b[K:\n'}
+[1.580269] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:196:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kforward declaration of \xe2\x80\x98\x1b[01m\x1b[Kstruct aris::plan::Plan::Imp\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.580297] (a10_dual) StderrLine: {'line': b'  196 |                 struct \x1b[01;36m\x1b[KImp\x1b[m\x1b[K;\n'}
+[1.580324] (a10_dual) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[1.580351] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:169:62:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Karis::core::ImpPtr<aris::plan::Plan::Imp> aris::plan::Plan::imp_\x1b[m\x1b[K\xe2\x80\x99 is private within this context\n'}
+[1.580378] (a10_dual) StderrLine: {'line': b'  169 |                                 saMove(target_pos, model_a1, \x1b[01;31m\x1b[Kimp_\x1b[m\x1b[K->m_);\n'}
+[1.580406] (a10_dual) StderrLine: {'line': b'      |                                                              \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[1.580433] (a10_dual) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7\x1b[m\x1b[K,\n'}
+[1.580461] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4\x1b[m\x1b[K,\n'}
+[1.580488] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5\x1b[m\x1b[K,\n'}
+[1.580516] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1\x1b[m\x1b[K:\n'}
+[1.580544] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:197:41:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared private here\n'}
+[1.580571] (a10_dual) StderrLine: {'line': b'  197 |                 aris::core::ImpPtr<Imp> \x1b[01;36m\x1b[Kimp_\x1b[m\x1b[K;\n'}
+[1.580598] (a10_dual) StderrLine: {'line': b'      |                                         \x1b[01;36m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[1.580626] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:169:66:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of incomplete type \xe2\x80\x98\x1b[01m\x1b[Kstruct aris::plan::Plan::Imp\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.580654] (a10_dual) StderrLine: {'line': b'  169 |                                 saMove(target_pos, model_a1, imp_\x1b[01;31m\x1b[K->\x1b[m\x1b[Km_);\n'}
+[1.580681] (a10_dual) StderrLine: {'line': b'      |                                                                  \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[1.580708] (a10_dual) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7\x1b[m\x1b[K,\n'}
+[1.580734] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4\x1b[m\x1b[K,\n'}
+[1.580764] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5\x1b[m\x1b[K,\n'}
+[1.580791] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1\x1b[m\x1b[K:\n'}
+[1.580818] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:196:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kforward declaration of \xe2\x80\x98\x1b[01m\x1b[Kstruct aris::plan::Plan::Imp\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.580847] (a10_dual) StderrLine: {'line': b'  196 |                 struct \x1b[01;36m\x1b[KImp\x1b[m\x1b[K;\n'}
+[1.580874] (a10_dual) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[1.580900] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:171:33:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Karis::core::ImpPtr<aris::plan::Plan::Imp> aris::plan::Plan::imp_\x1b[m\x1b[K\xe2\x80\x99 is private within this context\n'}
+[1.580932] (a10_dual) StderrLine: {'line': b'  171 |                         else if(\x1b[01;31m\x1b[Kimp_\x1b[m\x1b[K->m_ == 1)\n'}
+[1.580959] (a10_dual) StderrLine: {'line': b'      |                                 \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[1.580986] (a10_dual) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7\x1b[m\x1b[K,\n'}
+[1.581013] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4\x1b[m\x1b[K,\n'}
+[1.581040] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5\x1b[m\x1b[K,\n'}
+[1.581067] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1\x1b[m\x1b[K:\n'}
+[1.581095] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:197:41:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared private here\n'}
+[1.581123] (a10_dual) StderrLine: {'line': b'  197 |                 aris::core::ImpPtr<Imp> \x1b[01;36m\x1b[Kimp_\x1b[m\x1b[K;\n'}
+[1.581150] (a10_dual) StderrLine: {'line': b'      |                                         \x1b[01;36m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[1.581177] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:171:37:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of incomplete type \xe2\x80\x98\x1b[01m\x1b[Kstruct aris::plan::Plan::Imp\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.581206] (a10_dual) StderrLine: {'line': b'  171 |                         else if(imp_\x1b[01;31m\x1b[K->\x1b[m\x1b[Km_ == 1)\n'}
+[1.581233] (a10_dual) StderrLine: {'line': b'      |                                     \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[1.581261] (a10_dual) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7\x1b[m\x1b[K,\n'}
+[1.581288] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4\x1b[m\x1b[K,\n'}
+[1.581315] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5\x1b[m\x1b[K,\n'}
+[1.581343] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1\x1b[m\x1b[K:\n'}
+[1.581370] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:196:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kforward declaration of \xe2\x80\x98\x1b[01m\x1b[Kstruct aris::plan::Plan::Imp\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.581398] (a10_dual) StderrLine: {'line': b'  196 |                 struct \x1b[01;36m\x1b[KImp\x1b[m\x1b[K;\n'}
+[1.581425] (a10_dual) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[1.581453] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:173:62:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Karis::core::ImpPtr<aris::plan::Plan::Imp> aris::plan::Plan::imp_\x1b[m\x1b[K\xe2\x80\x99 is private within this context\n'}
+[1.581481] (a10_dual) StderrLine: {'line': b'  173 |                                 saMove(target_pos, model_a2, \x1b[01;31m\x1b[Kimp_\x1b[m\x1b[K->m_);\n'}
+[1.581508] (a10_dual) StderrLine: {'line': b'      |                                                              \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[1.581536] (a10_dual) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7\x1b[m\x1b[K,\n'}
+[1.581564] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4\x1b[m\x1b[K,\n'}
+[1.581591] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5\x1b[m\x1b[K,\n'}
+[1.581619] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1\x1b[m\x1b[K:\n'}
+[1.581647] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:197:41:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared private here\n'}
+[1.581674] (a10_dual) StderrLine: {'line': b'  197 |                 aris::core::ImpPtr<Imp> \x1b[01;36m\x1b[Kimp_\x1b[m\x1b[K;\n'}
+[1.581702] (a10_dual) StderrLine: {'line': b'      |                                         \x1b[01;36m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[1.581729] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:173:66:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kinvalid use of incomplete type \xe2\x80\x98\x1b[01m\x1b[Kstruct aris::plan::Plan::Imp\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.581757] (a10_dual) StderrLine: {'line': b'  173 |                                 saMove(target_pos, model_a2, imp_\x1b[01;31m\x1b[K->\x1b[m\x1b[Km_);\n'}
+[1.581785] (a10_dual) StderrLine: {'line': b'      |                                                                  \x1b[01;31m\x1b[K^~\x1b[m\x1b[K\n'}
+[1.581812] (a10_dual) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7\x1b[m\x1b[K,\n'}
+[1.581839] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4\x1b[m\x1b[K,\n'}
+[1.581866] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5\x1b[m\x1b[K,\n'}
+[1.581894] (a10_dual) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1\x1b[m\x1b[K:\n'}
+[1.581921] (a10_dual) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:196:24:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kforward declaration of \xe2\x80\x98\x1b[01m\x1b[Kstruct aris::plan::Plan::Imp\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.581948] (a10_dual) StderrLine: {'line': b'  196 |                 struct \x1b[01;36m\x1b[KImp\x1b[m\x1b[K;\n'}
+[1.581975] (a10_dual) StderrLine: {'line': b'      |                        \x1b[01;36m\x1b[K^~~\x1b[m\x1b[K\n'}
+[1.622788] (-) TimerEvent: {}
+[1.723414] (-) TimerEvent: {}
+[1.824397] (-) TimerEvent: {}
+[1.925101] (-) TimerEvent: {}
+[2.025952] (-) TimerEvent: {}
+[2.113637] (a10_dual) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/a10_dual.dir/build.make:160\xef\xbc\x9aCMakeFiles/a10_dual.dir/src/movel.cpp.o] \xe9\x94\x99\xe8\xaf\xaf 1\n'}
+[2.114015] (a10_dual) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:137\xef\xbc\x9aCMakeFiles/a10_dual.dir/all] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[2.114422] (a10_dual) StderrLine: {'line': b'gmake: *** [Makefile:146\xef\xbc\x9aall] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[2.116495] (a10_dual) CommandEnded: {'returncode': 2}
+[2.123097] (a10_dual) JobEnded: {'identifier': 'a10_dual', 'rc': 2}
+[2.126934] (-) TimerEvent: {}
+[2.133895] (-) EventReactorShutdown: {}

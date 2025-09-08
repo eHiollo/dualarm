@@ -1,0 +1,25 @@
+[35m[1mConsolidate compiler generated dependencies of target a10_dual[0m
+[ 12%] [32mBuilding CXX object CMakeFiles/a10_dual.dir/src/movel.cpp.o[0m
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:34:25:[m[K [01;31m[Kerror: [m[Knon-static data member declared with placeholder ‘[01m[Kauto[m[K’
+   34 |                         [01;31m[Kauto[m[K &value = cmdParams().at(param_name);
+      |                         [01;31m[K^~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:37:25:[m[K [01;31m[Kerror: [m[Knon-static data member declared with placeholder ‘[01m[Kauto[m[K’
+   37 |                         [01;31m[Kauto[m[K mat = cal_.calculateExpression(std::string(value));
+      |                         [01;31m[K^~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:39:25:[m[K [01;31m[Kerror: [m[K‘[01m[Kparam[m[K’ does not name a type
+   39 |                         [01;31m[Kparam[m[K.begin_output_pos.push_back(...);
+      |                         [01;31m[K^~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:40:25:[m[K [01;31m[Kerror: [m[K‘[01m[Kparam[m[K’ does not name a type
+   40 |                         [01;31m[Kparam[m[K.end_output_pos.push_back(...);
+      |                         [01;31m[K^~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:41:25:[m[K [01;31m[Kerror: [m[K‘[01m[Kparam[m[K’ does not name a type
+   41 |                         [01;31m[Kparam[m[K.vels = {...};
+      |                         [01;31m[K^~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:[m[K In member function ‘[01m[Kvirtual int my_cmd::MoveLL::executeRT()[m[K’:
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:78:29:[m[K [01;31m[Kerror: [m[Kinvalid use of member function ‘[01m[Karis::dynamic::Model* aris::plan::Plan::model()[m[K’ (did you forget the ‘[01m[K()[m[K’ ?)
+   78 |                 array pos = [01;31m[Kmodel[m[K.getInputPos;
+      |                             [01;31m[K^~~~~[m[K
+      |                                  [32m[K()[m[K
+gmake[2]: *** [CMakeFiles/a10_dual.dir/build.make:160：CMakeFiles/a10_dual.dir/src/movel.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/a10_dual.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

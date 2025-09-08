@@ -1,0 +1,22 @@
+[0.013s] Invoking command in '/home/allen/ros2_ws/build/a10_dual': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/allen/ros2_ws/build/a10_dual -- -j16 -l16
+[0.045s] [35m[1mConsolidate compiler generated dependencies of target a10_dual[0m
+[0.070s] [ 12%] [32mBuilding CXX object CMakeFiles/a10_dual.dir/src/movel.cpp.o[0m
+[0.198s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:39:18:[m[K [01;31m[Kerror: [m[Kinvalid preprocessing directive #\U000083b7\U000053d6\U000053c2\U00006570
+[0.198s]    39 |                 #[01;31m[K获取参数[m[K
+[0.198s]       |                  [01;31m[K^~~~~~~~[m[K
+[1.652s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:[m[K In member function ‘[01m[Kvirtual int my_cmd::MoveLL::executeRT()[m[K’:
+[1.652s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:77:25:[m[K [01;31m[Kerror: [m[K‘[01m[Kmodel_a1[m[K’ was not declared in this scope; did you mean ‘[01m[KmodelBase[m[K’?
+[1.652s]    77 |                         [01;31m[Kmodel_a1[m[K.setOutputPos(imp_->target_pos);
+[1.652s]       |                         [01;31m[K^~~~~~~~[m[K
+[1.652s]       |                         [32m[KmodelBase[m[K
+[1.655s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:84:47:[m[K [01;31m[Kerror: [m[K‘[01m[Karm1_input_angle[m[K’ was not declared in this scope; did you mean ‘[01m[Karm1_input_pos[m[K’?
+[1.655s]    84 |                         model_a1.getOutputPos([01;31m[Karm1_input_angle[m[K);
+[1.655s]       |                                               [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[1.655s]       |                                               [32m[Karm1_input_pos[m[K
+[1.656s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:90:17:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K}[m[K’ token
+[1.656s]    90 |                 [01;31m[K}[m[K
+[1.656s]       |                 [01;31m[K^[m[K
+[2.089s] gmake[2]: *** [CMakeFiles/a10_dual.dir/build.make:160：CMakeFiles/a10_dual.dir/src/movel.cpp.o] 错误 1
+[2.089s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/a10_dual.dir/all] 错误 2
+[2.089s] gmake: *** [Makefile:146：all] 错误 2
+[2.093s] Invoked command in '/home/allen/ros2_ws/build/a10_dual' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/allen/ros2_ws/build/a10_dual -- -j16 -l16

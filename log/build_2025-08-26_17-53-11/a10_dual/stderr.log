@@ -1,0 +1,16 @@
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:[m[K In member function ‘[01m[Kvirtual void my_cmd::MoveLL::prepareNrt()[m[K’:
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:23:38:[m[K [01;31m[Kerror: [m[K‘[01m[Kconst class std::map<std::basic_string_view<char>, std::basic_string_view<char> >[m[K’ has no member named ‘[01m[Kget[m[K’
+   23 |     std::stringstream ss(cmdParams().[01;31m[Kget[m[K<std::string>("p"));
+      |                                      [01;31m[K^~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:23:53:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+   23 |     std::stringstream ss(cmdParams().get<std::string[01;31m[K>[m[K("p"));
+      |                                                     [01;31m[K^[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:37:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kconst class std::map<std::basic_string_view<char>, std::basic_string_view<char> >[m[K’ has no member named ‘[01m[Kget[m[K’
+   37 |     double vel = cmdParams().[01;31m[Kget[m[K<double>("v");
+      |                              [01;31m[K^~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:37:34:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kdouble[m[K’
+   37 |     double vel = cmdParams().get<[01;31m[Kdouble[m[K>("v");
+      |                                  [01;31m[K^~~~~~[m[K
+gmake[2]: *** [CMakeFiles/a10_dual.dir/build.make:160：CMakeFiles/a10_dual.dir/src/movel.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/a10_dual.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

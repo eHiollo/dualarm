@@ -1,0 +1,35 @@
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:[m[K In member function ‘[01m[Kvirtual void my_cmd::MoveLL::prepareNrt()[m[K’:
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:60:34:[m[K [01;31m[Kerror: [m[Kcannot convert ‘[01m[Karis::dynamic::MultiModel[m[K’ to ‘[01m[Karis::dynamic::MultiModel*[m[K’ in assignment
+   60 |                 robot->dualArm = [01;31m[Kdynamic_cast<aris::dynamic::MultiModel&>(modelBase()[0])[m[K;
+      |                                  [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+      |                                  [01;31m[K|[m[K
+      |                                  [01;31m[Karis::dynamic::MultiModel[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:62:31:[m[K [01;31m[Kerror: [m[K‘[01m[KdualArm[m[K’ was not declared in this scope
+   62 |                 robot->arm1 = [01;31m[KdualArm[m[K.subModels().at(0);
+      |                               [01;31m[K^~~~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:66:71:[m[K [01;31m[Kerror: [m[K‘[01m[Karm1[m[K’ was not declared in this scope
+   66 |                 robot->model_a1 = dynamic_cast<aris::dynamic::Model&>([01;31m[Karm1[m[K);
+      |                                                                       [01;31m[K^~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:67:71:[m[K [01;31m[Kerror: [m[K‘[01m[Karm2[m[K’ was not declared in this scope
+   67 |                 robot->model_a2 = dynamic_cast<aris::dynamic::Model&>([01;31m[Karm2[m[K);
+      |                                                                       [01;31m[K^~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:69:75:[m[K [01;31m[Kerror: [m[K‘[01m[Kmodel_a1[m[K’ was not declared in this scope; did you mean ‘[01m[KmodelBase[m[K’?
+   69 |                 robot->eeA1 = dynamic_cast<aris::dynamic::GeneralMotion&>([01;31m[Kmodel_a1[m[K.generalMotionPool().at(0));
+      |                                                                           [01;31m[K^~~~~~~~[m[K
+      |                                                                           [32m[KmodelBase[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:70:75:[m[K [01;31m[Kerror: [m[K‘[01m[Kmodel_a2[m[K’ was not declared in this scope; did you mean ‘[01m[KmodelBase[m[K’?
+   70 |                 robot->eeA2 = dynamic_cast<aris::dynamic::GeneralMotion&>([01;31m[Kmodel_a2[m[K.generalMotionPool().at(0));
+      |                                                                           [01;31m[K^~~~~~~~[m[K
+      |                                                                           [32m[KmodelBase[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:[m[K In member function ‘[01m[Kvirtual int my_cmd::MoveLL::executeRT()[m[K’:
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:87:25:[m[K [01;31m[Kerror: [m[K‘[01m[Kmodel_a1[m[K’ was not declared in this scope; did you mean ‘[01m[KmodelBase[m[K’?
+   87 |                         [01;31m[Kmodel_a1[m[K->setOutputPos(robot->target_pos);
+      |                         [01;31m[K^~~~~~~~[m[K
+      |                         [32m[KmodelBase[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:94:48:[m[K [01;31m[Kerror: [m[K‘[01m[Karm1_input_angle[m[K’ was not declared in this scope; did you mean ‘[01m[Karm1_input_pos[m[K’?
+   94 |                         model_a1->getOutputPos([01;31m[Karm1_input_angle[m[K);
+      |                                                [01;31m[K^~~~~~~~~~~~~~~~[m[K
+      |                                                [32m[Karm1_input_pos[m[K
+gmake[2]: *** [CMakeFiles/a10_dual.dir/build.make:160：CMakeFiles/a10_dual.dir/src/movel.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/a10_dual.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

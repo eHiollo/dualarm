@@ -1,0 +1,68 @@
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:13:20:[m[K [01;31m[Kerror: [m[K‘[01m[Kmy_cmd::MoveL[m[K’ has not been declared
+   13 |     struct my_cmd::[01;31m[KMoveL[m[K::Imp {
+      |                    [01;31m[K^~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:13:31:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K{[m[K’ token
+   13 |     struct my_cmd::MoveL::Imp [01;31m[K{[m[K
+      |                               [01;31m[K^[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:20:10:[m[K [01;31m[Kerror: [m[K‘[01m[KMoveL[m[K’ has not been declared
+   20 |     auto [01;31m[KMoveL[m[K::prepareNrt()->void
+      |          [01;31m[K^~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:[m[K In function ‘[01m[Kvoid my_cmd::prepareNrt()[m[K’:
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:23:38:[m[K [01;31m[Kerror: [m[K‘[01m[KcmdParams[m[K’ was not declared in this scope
+   23 |     std::stringstream ss(std::string([01;31m[KcmdParams[m[K().at("p")));
+      |                                      [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:34:20:[m[K [01;31m[Kerror: [m[K‘[01m[KmotorOptions[m[K’ was not declared in this scope
+   34 |     for (auto& m : [01;31m[KmotorOptions[m[K()) m =
+      |                    [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:[m[K At global scope:
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:40:14:[m[K [01;31m[Kerror: [m[K‘[01m[KMoveL[m[K’ has not been declared
+   40 |         auto [01;31m[KMoveL[m[K::executeRT()->int
+      |              [01;31m[K^~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:[m[K In function ‘[01m[Kint my_cmd::executeRT()[m[K’:
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:42:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kimp_[m[K’ was not declared in this scope
+   42 |         [01;31m[Kimp_[m[K.reset(new Imp); //
+      |         [01;31m[K^~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:42:24:[m[K [01;31m[Kerror: [m[K‘[01m[KImp[m[K’ does not name a type
+   42 |         imp_.reset(new [01;31m[KImp[m[K); //
+      |                        [01;31m[K^~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:45:74:[m[K [01;31m[Kerror: [m[K‘[01m[KmodelBase[m[K’ was not declared in this scope
+   45 |                 auto& dualArm = dynamic_cast<aris::dynamic::MultiModel&>([01;31m[KmodelBase[m[K()[0]);
+      |                                                                          [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:51:34:[m[K [01;31m[Kerror: [m[Kcannot ‘[01m[Kdynamic_cast[m[K’ ‘[01m[Karm1[m[K’ (of type ‘[01m[K<type error>[m[K’) to type ‘[01m[Kclass aris::dynamic::Model&[m[K’ (source is not of class type)
+   51 |                 auto& model_a1 = [01;31m[Kdynamic_cast<aris::dynamic::Model&>(arm1)[m[K;
+      |                                  [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:52:34:[m[K [01;31m[Kerror: [m[Kcannot ‘[01m[Kdynamic_cast[m[K’ ‘[01m[Karm2[m[K’ (of type ‘[01m[K<type error>[m[K’) to type ‘[01m[Kclass aris::dynamic::Model&[m[K’ (source is not of class type)
+   52 |                 auto& model_a2 = [01;31m[Kdynamic_cast<aris::dynamic::Model&>(arm2)[m[K;
+      |                                  [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:[m[K At global scope:
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:63:9:[m[K [01;31m[Kerror: [m[K‘[01m[KMoveL[m[K’ does not name a type
+   63 |         [01;31m[KMoveL[m[K::MoveL(const std::string& name)
+      |         [01;31m[K^~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:75:5:[m[K [01;31m[Kerror: [m[K‘[01m[KMoveL[m[K’ does not name a type
+   75 |     [01;31m[KMoveL[m[K::~MoveL() = default;
+      |     [01;31m[K^~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:[m[K In function ‘[01m[Kvoid my_cmd::aris_reflection_register_function_()[m[K’:
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:81:36:[m[K [01;31m[Kerror: [m[K‘[01m[KMoveL[m[K’ was not declared in this scope; did you mean ‘[01m[Karis::plan::MoveL[m[K’?
+   81 |                 aris::core::class_<[01;31m[KMoveL[m[K>("MoveL")
+      |                                    [01;31m[K^~~~~[m[K
+      |                                    [32m[Karis::plan::MoveL[m[K
+In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:537:24:[m[K [01;36m[Knote: [m[K‘[01m[Karis::plan::MoveL[m[K’ declared here
+  537 |         class ARIS_API [01;36m[KMoveL[m[K : public aris::core::CloneObject<MoveL, Plan>{
+      |                        [01;36m[K^~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:81:41:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   81 |                 aris::core::class_<MoveL[01;31m[K>[m[K("MoveL")
+      |                                         [01;31m[K^[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:82:50:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+   82 |                         .inherit<aris::plan::Plan[01;31m[K>[m[K();
+      |                                                  [01;31m[K^[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:82:52:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K)[m[K’ token
+   82 |                         .inherit<aris::plan::Plan>([01;31m[K)[m[K;
+      |                                                    [01;31m[K^[m[K
+gmake[2]: *** [CMakeFiles/a10_dual.dir/build.make:160：CMakeFiles/a10_dual.dir/src/movel.cpp.o] 错误 1
+gmake[2]: *** 正在等待未完成的任务....
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/a10_dual.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

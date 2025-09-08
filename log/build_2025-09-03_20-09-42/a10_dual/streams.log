@@ -1,0 +1,40 @@
+[0.012s] Invoking command in '/home/allen/ros2_ws/build/a10_dual': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/allen/ros2_ws/build/a10_dual -- -j16 -l16
+[0.044s] [35m[1mConsolidate compiler generated dependencies of target a10_dual[0m
+[0.063s] [ 12%] [32mBuilding CXX object CMakeFiles/a10_dual.dir/src/movel.cpp.o[0m
+[1.329s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:[m[K In member function ‘[01m[Kvirtual void my_cmd::MoveLL::prepareNrt()[m[K’:
+[1.329s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:60:34:[m[K [01;31m[Kerror: [m[Kcannot ‘[01m[Kdynamic_cast[m[K’ ‘[01m[K*((my_cmd::MoveLL*)this)->my_cmd::MoveLL::<anonymous>.aris::core::CloneObject<my_cmd::MoveLL, aris::plan::Plan>::<anonymous>.aris::plan::Plan::modelBase()[m[K’ (of type ‘[01m[Kclass aris::dynamic::ModelBase[m[K’) to type ‘[01m[Kclass aris::dynamic::MultiModel*[m[K’ (source is not a pointer)
+[1.329s]    60 |                 robot->dualArm = [01;31m[Kdynamic_cast<aris::dynamic::MultiModel*>(modelBase()[0])[m[K;
+[1.329s]       |                                  [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.329s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:62:46:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[KsubModels[m[K’ in ‘[01m[K((my_cmd::MoveLL*)this)->my_cmd::MoveLL::robot.aris::core::ImpPtr<my_cmd::MoveLL::Imp>::operator->()->my_cmd::MoveLL::Imp::dualArm[m[K’, which is of pointer type ‘[01m[Karis::dynamic::MultiModel*[m[K’ (maybe you meant to use ‘[01m[K->[m[K’ ?)
+[1.329s]    62 |                 robot->arm1 = robot->dualArm.[01;31m[KsubModels[m[K().at(0);
+[1.329s]       |                                              [01;31m[K^~~~~~~~~[m[K
+[1.329s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:64:46:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[KsubModels[m[K’ in ‘[01m[K((my_cmd::MoveLL*)this)->my_cmd::MoveLL::robot.aris::core::ImpPtr<my_cmd::MoveLL::Imp>::operator->()->my_cmd::MoveLL::Imp::dualArm[m[K’, which is of pointer type ‘[01m[Karis::dynamic::MultiModel*[m[K’ (maybe you meant to use ‘[01m[K->[m[K’ ?)
+[1.329s]    64 |                 robot->arm2 = robot->dualArm.[01;31m[KsubModels[m[K().at(1);
+[1.329s]       |                                              [01;31m[K^~~~~~~~~[m[K
+[1.333s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:66:71:[m[K [01;31m[Kerror: [m[K‘[01m[Karm1[m[K’ was not declared in this scope
+[1.333s]    66 |                 robot->model_a1 = dynamic_cast<aris::dynamic::Model*>([01;31m[Karm1[m[K);
+[1.333s]       |                                                                       [01;31m[K^~~~[m[K
+[1.335s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:67:71:[m[K [01;31m[Kerror: [m[K‘[01m[Karm2[m[K’ was not declared in this scope
+[1.335s]    67 |                 robot->model_a2 = dynamic_cast<aris::dynamic::Model*>([01;31m[Karm2[m[K);
+[1.335s]       |                                                                       [01;31m[K^~~~[m[K
+[1.337s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:69:75:[m[K [01;31m[Kerror: [m[K‘[01m[Kmodel_a1[m[K’ was not declared in this scope; did you mean ‘[01m[KmodelBase[m[K’?
+[1.337s]    69 |                 robot->eeA1 = dynamic_cast<aris::dynamic::GeneralMotion*>([01;31m[Kmodel_a1[m[K.generalMotionPool().at(0));
+[1.337s]       |                                                                           [01;31m[K^~~~~~~~[m[K
+[1.337s]       |                                                                           [32m[KmodelBase[m[K
+[1.340s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:70:75:[m[K [01;31m[Kerror: [m[K‘[01m[Kmodel_a2[m[K’ was not declared in this scope; did you mean ‘[01m[KmodelBase[m[K’?
+[1.340s]    70 |                 robot->eeA2 = dynamic_cast<aris::dynamic::GeneralMotion*>([01;31m[Kmodel_a2[m[K.generalMotionPool().at(0));
+[1.340s]       |                                                                           [01;31m[K^~~~~~~~[m[K
+[1.340s]       |                                                                           [32m[KmodelBase[m[K
+[1.344s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:[m[K In member function ‘[01m[Kvirtual int my_cmd::MoveLL::executeRT()[m[K’:
+[1.344s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:87:25:[m[K [01;31m[Kerror: [m[K‘[01m[Kmodel_a1[m[K’ was not declared in this scope; did you mean ‘[01m[KmodelBase[m[K’?
+[1.344s]    87 |                         [01;31m[Kmodel_a1[m[K->setOutputPos(robot->target_pos);
+[1.344s]       |                         [01;31m[K^~~~~~~~[m[K
+[1.344s]       |                         [32m[KmodelBase[m[K
+[1.348s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:94:48:[m[K [01;31m[Kerror: [m[K‘[01m[Karm1_input_angle[m[K’ was not declared in this scope; did you mean ‘[01m[Karm1_input_pos[m[K’?
+[1.348s]    94 |                         model_a1->getOutputPos([01;31m[Karm1_input_angle[m[K);
+[1.348s]       |                                                [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[1.348s]       |                                                [32m[Karm1_input_pos[m[K
+[1.766s] gmake[2]: *** [CMakeFiles/a10_dual.dir/build.make:160：CMakeFiles/a10_dual.dir/src/movel.cpp.o] 错误 1
+[1.767s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/a10_dual.dir/all] 错误 2
+[1.767s] gmake: *** [Makefile:146：all] 错误 2
+[1.768s] Invoked command in '/home/allen/ros2_ws/build/a10_dual' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/allen/ros2_ws/build/a10_dual -- -j16 -l16

@@ -1,0 +1,11 @@
+[0.014s] Invoking command in '/home/allen/ros2_ws/build/a10_dual': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/allen/ros2_ws/build/a10_dual -- -j16 -l16
+[0.046s] [35m[1mConsolidate compiler generated dependencies of target a10_dual[0m
+[0.062s] [ 12%] [32mBuilding CXX object CMakeFiles/a10_dual.dir/src/movel.cpp.o[0m
+[1.349s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:[m[K In member function ‘[01m[Kvirtual void my_cmd::MoveLL::prepareNrt()[m[K’:
+[1.349s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:80:32:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass aris::dynamic::ModelBase[m[K’ has no member named ‘[01m[KsubModels[m[K’
+[1.349s]    80 |                 modelBase()[0].[01;31m[KsubModels[m[K().at(0).getOutputPos(imp_->arm1_p);
+[1.349s]       |                                [01;31m[K^~~~~~~~~[m[K
+[1.929s] gmake[2]: *** [CMakeFiles/a10_dual.dir/build.make:160：CMakeFiles/a10_dual.dir/src/movel.cpp.o] 错误 1
+[1.930s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/a10_dual.dir/all] 错误 2
+[1.930s] gmake: *** [Makefile:146：all] 错误 2
+[1.931s] Invoked command in '/home/allen/ros2_ws/build/a10_dual' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/allen/ros2_ws/build/a10_dual -- -j16 -l16

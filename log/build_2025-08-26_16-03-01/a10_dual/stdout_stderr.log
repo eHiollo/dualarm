@@ -1,0 +1,8 @@
+[ 12%] [32mBuilding CXX object CMakeFiles/a10_dual.dir/src/movel.cpp.o[0m
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1:10:[m[K [01;31m[Kfatal error: [m[KMoveL_Advanced.hpp: 没有那个文件或目录
+    1 | #include [01;31m[K"MoveL_Advanced.hpp"[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/a10_dual.dir/build.make:160：CMakeFiles/a10_dual.dir/src/movel.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/a10_dual.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

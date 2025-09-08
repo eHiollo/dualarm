@@ -1,0 +1,41 @@
+[0.012s] Invoking command in '/home/allen/ros2_ws/build/a10_dual': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/allen/ros2_ws/build/a10_dual -- -j16 -l16
+[0.065s] [ 12%] [32mBuilding CXX object CMakeFiles/a10_dual.dir/src/aris_node.cpp.o[0m
+[0.065s] [ 25%] [32mBuilding CXX object CMakeFiles/a10_dual.dir/src/movel.cpp.o[0m
+[3.561s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:[m[K In member function ‘[01m[Kvirtual void my_cmd::MoveLL::prepareNrt()[m[K’:
+[3.561s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:57:68:[m[K [01;31m[Kerror: [m[Kincompatible types in assignment of ‘[01m[Kdouble[m[K’ to ‘[01m[Kdouble [6][m[K’
+[3.561s]    57 |                         if(doubleParam("x")!=0.0001) [01;31m[Kimp_->arm1_p_d=doubleParam("x")[m[K;
+[3.561s]       |                                                      [01;31m[K~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~[m[K
+[3.561s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:58:68:[m[K [01;31m[Kerror: [m[Kincompatible types in assignment of ‘[01m[Kdouble[m[K’ to ‘[01m[Kdouble [6][m[K’
+[3.561s]    58 |                         if(doubleParam("y")!=0.0001) [01;31m[Kimp_->arm1_p_d=doubleParam("y")[m[K;
+[3.561s]       |                                                      [01;31m[K~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~[m[K
+[3.561s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:59:68:[m[K [01;31m[Kerror: [m[Kincompatible types in assignment of ‘[01m[Kdouble[m[K’ to ‘[01m[Kdouble [6][m[K’
+[3.561s]    59 |                         if(doubleParam("z")!=0.0001) [01;31m[Kimp_->arm1_p_d=doubleParam("z")[m[K;
+[3.561s]       |                                                      [01;31m[K~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~[m[K
+[3.561s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:62:68:[m[K [01;31m[Kerror: [m[Kincompatible types in assignment of ‘[01m[Kdouble[m[K’ to ‘[01m[Kdouble [6][m[K’
+[3.565s]    62 |                         if(doubleParam("x")!=0.0001) [01;31m[Kimp_->arm2_p_d=doubleParam("x")[m[K;
+[3.565s]       |                                                      [01;31m[K~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~[m[K
+[3.565s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:63:68:[m[K [01;31m[Kerror: [m[Kincompatible types in assignment of ‘[01m[Kdouble[m[K’ to ‘[01m[Kdouble [6][m[K’
+[3.565s]    63 |                         if(doubleParam("y")!=0.0001) [01;31m[Kimp_->arm2_p_d=doubleParam("y")[m[K;
+[3.565s]       |                                                      [01;31m[K~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~[m[K
+[3.565s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:64:68:[m[K [01;31m[Kerror: [m[Kincompatible types in assignment of ‘[01m[Kdouble[m[K’ to ‘[01m[Kdouble [6][m[K’
+[3.565s]    64 |                         if(doubleParam("z")!=0.0001) [01;31m[Kimp_->arm2_p_d=doubleParam("z")[m[K;
+[3.565s]       |                                                      [01;31m[K~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~[m[K
+[3.567s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:78:35:[m[K [01;31m[Kerror: [m[K‘[01m[Karm1_p_d[m[K’ was not declared in this scope
+[3.567s]    78 |                 long long dis=Dis([01;31m[Karm1_p_d[m[K,arm1_p);
+[3.567s]       |                                   [01;31m[K^~~~~~~~[m[K
+[3.572s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:78:44:[m[K [01;31m[Kerror: [m[K‘[01m[Karm1_p[m[K’ was not declared in this scope
+[3.572s]    78 |                 long long dis=Dis(arm1_p_d,[01;31m[Karm1_p[m[K);
+[3.572s]       |                                            [01;31m[K^~~~~~[m[K
+[3.572s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:[m[K In member function ‘[01m[Kvirtual int my_cmd::MoveLL::executeRT()[m[K’:
+[3.572s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:109:34:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass aris::dynamic::Model[m[K’ has no member named ‘[01m[KgetCurrentPos[m[K’
+[3.572s]   109 |                         model_a1.[01;31m[KgetCurrentPos[m[K(imp_->arm1_p);
+[3.573s]       |                                  [01;31m[K^~~~~~~~~~~~~[m[K
+[3.576s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:111:49:[m[K [01;31m[Kerror: [m[K‘[01m[Karm1_p[m[K’ was not declared in this scope; did you mean ‘[01m[Karm1[m[K’?
+[3.576s]   111 |                         double arm1_p_dump[6] = [01;31m[Karm1_p[m[K;
+[3.576s]       |                                                 [01;31m[K^~~~~~[m[K
+[3.576s]       |                                                 [32m[Karm1[m[K
+[4.219s] gmake[2]: *** [CMakeFiles/a10_dual.dir/build.make:160：CMakeFiles/a10_dual.dir/src/movel.cpp.o] 错误 1
+[4.219s] gmake[2]: *** 正在等待未完成的任务....
+[7.292s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/a10_dual.dir/all] 错误 2
+[7.292s] gmake: *** [Makefile:146：all] 错误 2
+[7.295s] Invoked command in '/home/allen/ros2_ws/build/a10_dual' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/allen/ros2_ws/build/a10_dual -- -j16 -l16

@@ -1,0 +1,116 @@
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:34:52:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+   34 |                         aris::dynamic::MultiModel& [01;31m[Karm1[m[K
+      |                                                    [01;31m[K^~~~[m[K
+      |                                                        [32m[K;[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:35:52:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+   35 |                         aris::dynamic::MultiModel& [01;31m[Karm2[m[K
+      |                                                    [01;31m[K^~~~[m[K
+      |                                                        [32m[K;[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:36:47:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+   36 |                         aris::dynamic::Model& [01;31m[Kmodel_a1[m[K
+      |                                               [01;31m[K^~~~~~~~[m[K
+      |                                                       [32m[K;[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:37:47:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+   37 |                         aris::dynamic::Model& [01;31m[Kmodel_a1[m[K
+      |                                               [01;31m[K^~~~~~~~[m[K
+      |                                                       [32m[K;[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:37:47:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Karis::dynamic::Model& my_cmd::MoveLL::Imp::model_a1[m[K’
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:36:47:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Karis::dynamic::Model& my_cmd::MoveLL::Imp::model_a1[m[K’
+   36 |                         aris::dynamic::Model& [01;36m[Kmodel_a1[m[K
+      |                                               [01;36m[K^~~~~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:38:55:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+   38 |                         aris::dynamic::GeneralMotion& [01;31m[KeeA1[m[K
+      |                                                       [01;31m[K^~~~[m[K
+      |                                                           [32m[K;[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:39:55:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+   39 |                         aris::dynamic::GeneralMotion& [01;31m[KeeA1[m[K
+      |                                                       [01;31m[K^~~~[m[K
+      |                                                           [32m[K;[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:39:55:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Karis::dynamic::GeneralMotion& my_cmd::MoveLL::Imp::eeA1[m[K’
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:38:55:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Karis::dynamic::GeneralMotion& my_cmd::MoveLL::Imp::eeA1[m[K’
+   38 |                         aris::dynamic::GeneralMotion& [01;36m[KeeA1[m[K
+      |                                                       [01;36m[K^~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:11:5:[m[K [01;31m[Kerror: [m[Knew types may not be defined in a return type
+   11 |     [01;31m[Kstruct[m[K MoveLL::Imp {
+      |     [01;31m[K^~~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:11:5:[m[K [01;36m[Knote: [m[K(perhaps a semicolon is missing after the definition of ‘[01m[Kmy_cmd::MoveLL::Imp[m[K’)
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:11:5:[m[K [01;31m[Kerror: [m[Ktwo or more data types in declaration of ‘[01m[KprepareNrt[m[K’
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:[m[K In member function ‘[01m[Kvirtual int my_cmd::MoveLL::executeRT()[m[K’:
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:87:25:[m[K [01;31m[Kerror: [m[K‘[01m[Kmodel_a1[m[K’ was not declared in this scope; did you mean ‘[01m[KmodelBase[m[K’?
+   87 |                         [01;31m[Kmodel_a1[m[K.setOutputPos(imp_->target_pos);
+      |                         [01;31m[K^~~~~~~~[m[K
+      |                         [32m[KmodelBase[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:87:47:[m[K [01;31m[Kerror: [m[K‘[01m[Karis::core::ImpPtr<aris::plan::Plan::Imp> aris::plan::Plan::imp_[m[K’ is private within this context
+   87 |                         model_a1.setOutputPos([01;31m[Kimp_[m[K->target_pos);
+      |                                               [01;31m[K^~~~[m[K
+In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:197:41:[m[K [01;36m[Knote: [m[Kdeclared private here
+  197 |                 aris::core::ImpPtr<Imp> [01;36m[Kimp_[m[K;
+      |                                         [01;36m[K^~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:87:51:[m[K [01;31m[Kerror: [m[Kinvalid use of incomplete type ‘[01m[Kstruct aris::plan::Plan::Imp[m[K’
+   87 |                         model_a1.setOutputPos(imp_[01;31m[K->[m[Ktarget_pos);
+      |                                                   [01;31m[K^~[m[K
+In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:196:24:[m[K [01;36m[Knote: [m[Kforward declaration of ‘[01m[Kstruct aris::plan::Plan::Imp[m[K’
+  196 |                 struct [01;36m[KImp[m[K;
+      |                        [01;36m[K^~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:94:47:[m[K [01;31m[Kerror: [m[K‘[01m[Karm1_input_angle[m[K’ was not declared in this scope; did you mean ‘[01m[Karm1_input_pos[m[K’?
+   94 |                         model_a1.getOutputPos([01;31m[Karm1_input_angle[m[K);
+      |                                               [01;31m[K^~~~~~~~~~~~~~~~[m[K
+      |                                               [32m[Karm1_input_pos[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:96:90:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[Kdsadwdsadwdsa[m[K’
+   96 |                                 << arm1_input_pos[2] << '\t' << arm1_input_pos[3] << '\t'[01;31m[K [m[K[32m[Kdsadwdsadwdsa[m[K
+      |                                                                                          [01;31m[K^[m[K[32m[K~~~~~~~~~~~~~[m[K
+      |                                                                                          [32m[K;[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:100:17:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K}[m[K’ token
+  100 |                 [01;31m[K}[m[K
+      |                 [01;31m[K^[m[K
+In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/core/core.hpp:5[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:1[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+/usr/aris/aris-2.3.10.240826/include/aris/core/object.hpp: In instantiation of ‘[01m[Karis::core::ImpPtr<T>::ImpPtr() [with T = my_cmd::MoveLL::Imp][m[K’:
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:104:40:[m[K   required from here
+[01m[K/usr/aris/aris-2.3.10.240826/include/aris/core/object.hpp:27:53:[m[K [01;31m[Kerror: [m[Kuse of deleted function ‘[01m[Kmy_cmd::MoveLL::Imp::Imp()[m[K’
+   27 |                 explicit ImpPtr() :data_unique_ptr_([01;31m[Knew T[m[K) {}
+      |                                                     [01;31m[K^~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:11:20:[m[K [01;36m[Knote: [m[K‘[01m[Kmy_cmd::MoveLL::Imp::Imp()[m[K’ is implicitly deleted because the default definition would be ill-formed:
+   11 |     struct MoveLL::[01;36m[KImp[m[K {
+      |                    [01;36m[K^~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:11:20:[m[K [01;31m[Kerror: [m[Kuninitialized reference member in ‘[01m[Kstruct my_cmd::MoveLL::Imp[m[K’
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:33:52:[m[K [01;36m[Knote: [m[K‘[01m[Karis::dynamic::MultiModel& my_cmd::MoveLL::Imp::dualArm[m[K’ should be initialized
+   33 |                         aris::dynamic::MultiModel& [01;36m[KdualArm[m[K;
+      |                                                    [01;36m[K^~~~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:11:20:[m[K [01;31m[Kerror: [m[Kuninitialized reference member in ‘[01m[Kstruct my_cmd::MoveLL::Imp[m[K’
+   11 |     struct MoveLL::[01;31m[KImp[m[K {
+      |                    [01;31m[K^~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:34:52:[m[K [01;36m[Knote: [m[K‘[01m[Karis::dynamic::MultiModel& my_cmd::MoveLL::Imp::arm1[m[K’ should be initialized
+   34 |                         aris::dynamic::MultiModel& [01;36m[Karm1[m[K
+      |                                                    [01;36m[K^~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:11:20:[m[K [01;31m[Kerror: [m[Kuninitialized reference member in ‘[01m[Kstruct my_cmd::MoveLL::Imp[m[K’
+   11 |     struct MoveLL::[01;31m[KImp[m[K {
+      |                    [01;31m[K^~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:35:52:[m[K [01;36m[Knote: [m[K‘[01m[Karis::dynamic::MultiModel& my_cmd::MoveLL::Imp::arm2[m[K’ should be initialized
+   35 |                         aris::dynamic::MultiModel& [01;36m[Karm2[m[K
+      |                                                    [01;36m[K^~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:11:20:[m[K [01;31m[Kerror: [m[Kuninitialized reference member in ‘[01m[Kstruct my_cmd::MoveLL::Imp[m[K’
+   11 |     struct MoveLL::[01;31m[KImp[m[K {
+      |                    [01;31m[K^~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:36:47:[m[K [01;36m[Knote: [m[K‘[01m[Karis::dynamic::Model& my_cmd::MoveLL::Imp::model_a1[m[K’ should be initialized
+   36 |                         aris::dynamic::Model& [01;36m[Kmodel_a1[m[K
+      |                                               [01;36m[K^~~~~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:11:20:[m[K [01;31m[Kerror: [m[Kuninitialized reference member in ‘[01m[Kstruct my_cmd::MoveLL::Imp[m[K’
+   11 |     struct MoveLL::[01;31m[KImp[m[K {
+      |                    [01;31m[K^~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:38:55:[m[K [01;36m[Knote: [m[K‘[01m[Karis::dynamic::GeneralMotion& my_cmd::MoveLL::Imp::eeA1[m[K’ should be initialized
+   38 |                         aris::dynamic::GeneralMotion& [01;36m[KeeA1[m[K
+      |                                                       [01;36m[K^~~~[m[K
+gmake[2]: *** [CMakeFiles/a10_dual.dir/build.make:160：CMakeFiles/a10_dual.dir/src/movel.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/a10_dual.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

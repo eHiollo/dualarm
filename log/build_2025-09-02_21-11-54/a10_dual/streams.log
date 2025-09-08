@@ -1,0 +1,28 @@
+[0.012s] Invoking command in '/home/allen/ros2_ws/build/a10_dual': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/allen/ros2_ws/build/a10_dual -- -j16 -l16
+[0.042s] [35m[1mConsolidate compiler generated dependencies of target a10_dual[0m
+[0.061s] [ 12%] [32mBuilding CXX object CMakeFiles/a10_dual.dir/src/movel.cpp.o[0m
+[1.711s] [ 25%] [32m[1mLinking CXX executable a10_dual[0m
+[1.908s] [100%] Built target a10_dual
+[1.915s] Invoked command in '/home/allen/ros2_ws/build/a10_dual' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/allen/ros2_ws/build/a10_dual -- -j16 -l16
+[1.917s] Invoking command in '/home/allen/ros2_ws/build/a10_dual': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/allen/ros2_ws/build/a10_dual
+[1.922s] -- Install configuration: ""
+[1.922s] -- Installing: /home/allen/ros2_ws/install/a10_dual/lib/a10_dual/a10_dual
+[1.925s] -- Set runtime path of "/home/allen/ros2_ws/install/a10_dual/lib/a10_dual/a10_dual" to ""
+[1.925s] -- Up-to-date: /home/allen/ros2_ws/install/a10_dual/share/a10_dual/xml
+[1.926s] -- Up-to-date: /home/allen/ros2_ws/install/a10_dual/share/a10_dual/xml/cs.xml
+[1.926s] -- Up-to-date: /home/allen/ros2_ws/install/a10_dual/share/ament_index/resource_index/package_run_dependencies/a10_dual
+[1.926s] -- Up-to-date: /home/allen/ros2_ws/install/a10_dual/share/ament_index/resource_index/parent_prefix_path/a10_dual
+[1.926s] -- Up-to-date: /home/allen/ros2_ws/install/a10_dual/share/a10_dual/environment/ament_prefix_path.sh
+[1.926s] -- Up-to-date: /home/allen/ros2_ws/install/a10_dual/share/a10_dual/environment/ament_prefix_path.dsv
+[1.926s] -- Up-to-date: /home/allen/ros2_ws/install/a10_dual/share/a10_dual/environment/path.sh
+[1.926s] -- Up-to-date: /home/allen/ros2_ws/install/a10_dual/share/a10_dual/environment/path.dsv
+[1.926s] -- Up-to-date: /home/allen/ros2_ws/install/a10_dual/share/a10_dual/local_setup.bash
+[1.926s] -- Up-to-date: /home/allen/ros2_ws/install/a10_dual/share/a10_dual/local_setup.sh
+[1.926s] -- Up-to-date: /home/allen/ros2_ws/install/a10_dual/share/a10_dual/local_setup.zsh
+[1.926s] -- Up-to-date: /home/allen/ros2_ws/install/a10_dual/share/a10_dual/local_setup.dsv
+[1.926s] -- Installing: /home/allen/ros2_ws/install/a10_dual/share/a10_dual/package.dsv
+[1.926s] -- Up-to-date: /home/allen/ros2_ws/install/a10_dual/share/ament_index/resource_index/packages/a10_dual
+[1.926s] -- Up-to-date: /home/allen/ros2_ws/install/a10_dual/share/a10_dual/cmake/a10_dualConfig.cmake
+[1.926s] -- Up-to-date: /home/allen/ros2_ws/install/a10_dual/share/a10_dual/cmake/a10_dualConfig-version.cmake
+[1.926s] -- Up-to-date: /home/allen/ros2_ws/install/a10_dual/share/a10_dual/package.xml
+[1.927s] Invoked command in '/home/allen/ros2_ws/build/a10_dual' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/allen/ros2_ws/build/a10_dual

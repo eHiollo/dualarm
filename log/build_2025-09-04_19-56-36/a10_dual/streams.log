@@ -1,0 +1,26 @@
+[0.008s] Invoking command in '/home/allen/ros2_ws/build/a10_dual': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/allen/ros2_ws/build/a10_dual -- -j16 -l16
+[0.050s] [35m[1mConsolidate compiler generated dependencies of target a10_dual[0m
+[0.070s] [ 12%] [32mBuilding CXX object CMakeFiles/a10_dual.dir/src/movel.cpp.o[0m
+[1.966s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:[m[K In member function ‘[01m[Kvirtual int my_cmd::MoveLL::executeRT()[m[K’:
+[1.966s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:86:30:[m[K [01;31m[Kerror: [m[Kuninitialized ‘[01m[Kconst xn[m[K’ [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+[1.966s]    86 |                 const double [01;31m[Kxn[m[K;
+[1.966s]       |                              [01;31m[K^~[m[K
+[1.966s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:87:30:[m[K [01;31m[Kerror: [m[Kuninitialized ‘[01m[Kconst yn[m[K’ [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+[1.966s]    87 |                 const double [01;31m[Kyn[m[K;
+[1.966s]       |                              [01;31m[K^~[m[K
+[1.966s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:88:30:[m[K [01;31m[Kerror: [m[Kuninitialized ‘[01m[Kconst zn[m[K’ [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+[1.966s]    88 |                 const double [01;31m[Kzn[m[K;
+[1.966s]       |                              [01;31m[K^~[m[K
+[1.966s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:121:27:[m[K [01;31m[Kerror: [m[Kassignment of read-only variable ‘[01m[Kxn[m[K’
+[1.966s]   121 |                         [01;31m[Kxn=(imp_->arm1_p_d[0]-imp_->arm1_p[0])/imp_->move_n[m[K; std::cout << "【增量xn：】"<< xn << std::endl;
+[1.966s]       |                         [01;31m[K~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.966s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:122:27:[m[K [01;31m[Kerror: [m[Kassignment of read-only variable ‘[01m[Kyn[m[K’
+[1.966s]   122 |                         [01;31m[Kyn=(imp_->arm1_p_d[1]-imp_->arm1_p[1])/imp_->move_n[m[K; std::cout << "【增量yn：】"<< yn << std::endl;
+[1.966s]       |                         [01;31m[K~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.966s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:123:27:[m[K [01;31m[Kerror: [m[Kassignment of read-only variable ‘[01m[Kzn[m[K’
+[1.966s]   123 |                         [01;31m[Kzn=(imp_->arm1_p_d[2]-imp_->arm1_p[2])/imp_->move_n[m[K; std::cout << "【增量zn：】"<< zn << std::endl;
+[1.966s]       |                         [01;31m[K~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.516s] gmake[2]: *** [CMakeFiles/a10_dual.dir/build.make:160：CMakeFiles/a10_dual.dir/src/movel.cpp.o] 错误 1
+[2.516s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/a10_dual.dir/all] 错误 2
+[2.516s] gmake: *** [Makefile:146：all] 错误 2
+[2.518s] Invoked command in '/home/allen/ros2_ws/build/a10_dual' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/allen/ros2_ws/build/a10_dual -- -j16 -l16

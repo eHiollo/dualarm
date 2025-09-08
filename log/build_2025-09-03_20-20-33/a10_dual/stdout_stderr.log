@@ -1,0 +1,53 @@
+[35m[1mConsolidate compiler generated dependencies of target a10_dual[0m
+[ 25%] [32mBuilding CXX object CMakeFiles/a10_dual.dir/src/movel.cpp.o[0m
+[ 25%] [32mBuilding CXX object CMakeFiles/a10_dual.dir/src/aris_node.cpp.o[0m
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:[m[K In member function ‘[01m[Kvirtual void my_cmd::MoveLL::prepareNrt()[m[K’:
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:41:17:[m[K [01;31m[Kerror: [m[K‘[01m[Krobot[m[K’ was not declared in this scope; did you mean ‘[01m[Karis::robot[m[K’?
+   41 |                 [01;31m[Krobot[m[K->x=doubleParam("x");
+      |                 [01;31m[K^~~~~[m[K
+      |                 [32m[Karis::robot[m[K
+In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/robot/robot.hpp:1[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:7[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/server/api.hpp:10[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/server/server.hpp:6[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:6[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[01m[K/usr/aris/aris-2.3.10.240826/include/aris/robot/ur.hpp:15:17:[m[K [01;36m[Knote: [m[K‘[01m[Karis::robot[m[K’ declared here
+   15 | namespace aris::[01;36m[Krobot[m[K
+      |                 [01;36m[K^~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:[m[K In member function ‘[01m[Kvirtual int my_cmd::MoveLL::executeRT()[m[K’:
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:80:33:[m[K [01;31m[Kerror: [m[Kbase operand of ‘[01m[K->[m[K’ has non-pointer type ‘[01m[Karis::dynamic::Model[m[K’
+   80 |                         model_a1[01;31m[K->[m[KsetOutputPos(robot->target_pos);
+      |                                 [01;31m[K^~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:80:48:[m[K [01;31m[Kerror: [m[K‘[01m[Krobot[m[K’ was not declared in this scope; did you mean ‘[01m[Karis::robot[m[K’?
+   80 |                         model_a1->setOutputPos([01;31m[Krobot[m[K->target_pos);
+      |                                                [01;31m[K^~~~~[m[K
+      |                                                [32m[Karis::robot[m[K
+In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/robot/robot.hpp:1[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:7[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/server/api.hpp:10[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/server/server.hpp:6[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:6[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[01m[K/usr/aris/aris-2.3.10.240826/include/aris/robot/ur.hpp:15:17:[m[K [01;36m[Knote: [m[K‘[01m[Karis::robot[m[K’ declared here
+   15 | namespace aris::[01;36m[Krobot[m[K
+      |                 [01;36m[K^~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:81:37:[m[K [01;31m[Kerror: [m[Kbase operand of ‘[01m[K->[m[K’ has non-pointer type ‘[01m[Karis::dynamic::Model[m[K’
+   81 |                         if (model_a1[01;31m[K->[m[KinverseKinematics())std::cout << "arm1 inverse failed" << std::endl;
+      |                                     [01;31m[K^~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:83:33:[m[K [01;31m[Kerror: [m[Kbase operand of ‘[01m[K->[m[K’ has non-pointer type ‘[01m[Karis::dynamic::Model[m[K’
+   83 |                         model_a1[01;31m[K->[m[KgetInputPos(arm1_input_pos);
+      |                                 [01;31m[K^~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:87:33:[m[K [01;31m[Kerror: [m[Kbase operand of ‘[01m[K->[m[K’ has non-pointer type ‘[01m[Karis::dynamic::Model[m[K’
+   87 |                         model_a1[01;31m[K->[m[KgetOutputPos(arm1_input_angle);
+      |                                 [01;31m[K^~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:87:48:[m[K [01;31m[Kerror: [m[K‘[01m[Karm1_input_angle[m[K’ was not declared in this scope; did you mean ‘[01m[Karm1_input_pos[m[K’?
+   87 |                         model_a1->getOutputPos([01;31m[Karm1_input_angle[m[K);
+      |                                                [01;31m[K^~~~~~~~~~~~~~~~[m[K
+      |                                                [32m[Karm1_input_pos[m[K
+gmake[2]: *** [CMakeFiles/a10_dual.dir/build.make:160：CMakeFiles/a10_dual.dir/src/movel.cpp.o] 错误 1
+gmake[2]: *** 正在等待未完成的任务....
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/a10_dual.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

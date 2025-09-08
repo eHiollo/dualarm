@@ -1,0 +1,14 @@
+[0.012s] Invoking command in '/home/allen/ros2_ws/build/a10_dual': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/allen/ros2_ws/build/a10_dual -- -j8 -l8
+[0.074s] [35m[1mConsolidate compiler generated dependencies of target a10_dual[0m
+[0.092s] [ 12%] [32mBuilding CXX object CMakeFiles/a10_dual.dir/src/basic_cmd.cpp.o[0m
+[1.500s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/basic_cmd.cpp:[m[K In constructor ‘[01m[Kbasic_cmd::ModelSetPos::ModelSetPos(const string&)[m[K’:
+[1.500s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/basic_cmd.cpp:144:55:[m[K [01;31m[Kerror: [m[Kinconsistent user-defined literal suffixes ‘[01m[KMoveL_Advanced[m[K’ and ‘[01m[Kgroup[m[K’ in string literal
+[1.500s]   144 |                         "<Command name="MoveL_Advanced[01;31m[K" default="group[m[K">"
+[1.500s]       |                                                       [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[1.500s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/basic_cmd.cpp:151:67:[m[K [01;31m[Kerror: [m[Kunable to find string literal operator ‘[01m[Koperator""MoveL_Advanced[m[K’ with ‘[01m[Kconst char [82][m[K’, ‘[01m[Klong unsigned int[m[K’ arguments
+[1.500s]   151 |                         "        <pos type="Param" abbreviation="p[01;31m[K" default="[m[K0.1 0.2 0.3 0 0 0"/>"
+[1.500s]       |                                                                   [01;31m[K^~~~~~~~~~~[m[K
+[1.966s] gmake[2]: *** [CMakeFiles/a10_dual.dir/build.make:104：CMakeFiles/a10_dual.dir/src/basic_cmd.cpp.o] 错误 1
+[1.966s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/a10_dual.dir/all] 错误 2
+[1.966s] gmake: *** [Makefile:146：all] 错误 2
+[1.970s] Invoked command in '/home/allen/ros2_ws/build/a10_dual' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/allen/ros2_ws/build/a10_dual -- -j8 -l8

@@ -1,0 +1,364 @@
+-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Added test 'copyright' to check source files copyright and LICENSE
+-- Added test 'cppcheck' to perform static code analysis on C / C++ code
+-- Configured cppcheck include dirs: 
+-- Configured cppcheck exclude dirs and/or files: 
+-- Added test 'cpplint' to check C / C++ code against the Google style
+-- Configured cpplint exclude dirs and/or files: 
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'uncrustify' to check C / C++ code style
+-- Configured uncrustify additional arguments: 
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/allen/ros2_ws/build/a10_dual
+[35m[1mConsolidate compiler generated dependencies of target a10_dual[0m
+[ 12%] [32mBuilding CXX object CMakeFiles/a10_dual.dir/src/movel.cpp.o[0m
+In file included from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:1:[m[K [01;31m[Kerror: [m[Kunterminated #ifndef
+    1 | #ifndef MOVEL_HPP_
+      | 
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:9:31:[m[K [01;31m[Kerror: [m[Kdefinition of ‘[01m[Kvoid MoveL::prepareNrt()[m[K’ is not in namespace enclosing ‘[01m[KMoveL[m[K’ [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+    9 |     auto MoveL::prepareNrt()->[01;31m[Kvoid[m[K
+      |                               [01;31m[K^~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:15:34:[m[K [01;31m[Kerror: [m[Kdefinition of ‘[01m[Kint MoveL::executeRT()[m[K’ is not in namespace enclosing ‘[01m[KMoveL[m[K’ [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+   15 |         auto MoveL::executeRT()->[01;31m[Kint[m[K
+      |                                  [01;31m[K^~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:[m[K In member function ‘[01m[Kvirtual int MoveL::executeRT()[m[K’:
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:35:61:[m[K [01;31m[Kerror: [m[Kdefinition of ‘[01m[Kauto MoveL::executeRT()::<lambda>::operator()(double*) const[m[K’ is not in namespace enclosing ‘[01m[KMoveL::executeRT()::<lambda>[m[K’ [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+   35 |                 auto daJointMove = [&](double target_mp_[12][01;31m[K)[m[K
+      |                                                             [01;31m[K^[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:56:110:[m[K [01;31m[Kerror: [m[Kdefinition of ‘[01m[Kauto MoveL::executeRT()::<lambda>::operator()(const double*, const double*, size_t) const[m[K’ is not in namespace enclosing ‘[01m[KMoveL::executeRT()::<lambda>[m[K’ [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+   56 |         auto motorsPositionCheck = [](const double* current_sa_angle_, const double* target_pos_, size_t dim_[01;31m[K)[m[K
+      |                                                                                                              [01;31m[K^[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:68:88:[m[K [01;31m[Kerror: [m[Kdefinition of ‘[01m[Kauto MoveL::executeRT()::<lambda>::operator()(double*, aris::dynamic::Model&, int) const[m[K’ is not in namespace enclosing ‘[01m[KMoveL::executeRT()::<lambda>[m[K’ [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+   68 |                 auto saMove = [&](double* pos_, aris::dynamic::Model& model_, int type_[01;31m[K)[m[K {
+      |                                                                                        [01;31m[K^[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:97:17:[m[K [01;31m[Kerror: [m[K‘[01m[Karis::core::ImpPtr<aris::plan::Plan::Imp> aris::plan::Plan::imp_[m[K’ is private within this context
+   97 |                 [01;31m[Kimp_[m[K->m_ = int32Param("model");
+      |                 [01;31m[K^~~~[m[K
+In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:197:41:[m[K [01;36m[Knote: [m[Kdeclared private here
+  197 |                 aris::core::ImpPtr<Imp> [01;36m[Kimp_[m[K;
+      |                                         [01;36m[K^~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:97:21:[m[K [01;31m[Kerror: [m[Kinvalid use of incomplete type ‘[01m[Kstruct aris::plan::Plan::Imp[m[K’
+   97 |                 imp_[01;31m[K->[m[Km_ = int32Param("model");
+      |                     [01;31m[K^~[m[K
+In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:196:24:[m[K [01;36m[Knote: [m[Kforward declaration of ‘[01m[Kstruct aris::plan::Plan::Imp[m[K’
+  196 |                 struct [01;36m[KImp[m[K;
+      |                        [01;36m[K^~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:104:21:[m[K [01;31m[Kerror: [m[K‘[01m[Karis::core::ImpPtr<aris::plan::Plan::Imp> aris::plan::Plan::imp_[m[K’ is private within this context
+  104 |                 if(![01;31m[Kimp_[m[K->init)
+      |                     [01;31m[K^~~~[m[K
+In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:197:41:[m[K [01;36m[Knote: [m[Kdeclared private here
+  197 |                 aris::core::ImpPtr<Imp> [01;36m[Kimp_[m[K;
+      |                                         [01;36m[K^~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:104:25:[m[K [01;31m[Kerror: [m[Kinvalid use of incomplete type ‘[01m[Kstruct aris::plan::Plan::Imp[m[K’
+  104 |                 if(!imp_[01;31m[K->[m[Kinit)
+      |                         [01;31m[K^~[m[K
+In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:196:24:[m[K [01;36m[Knote: [m[Kforward declaration of ‘[01m[Kstruct aris::plan::Plan::Imp[m[K’
+  196 |                 struct [01;36m[KImp[m[K;
+      |                        [01;36m[K^~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:115:33:[m[K [01;31m[Kerror: [m[K‘[01m[Karis::core::ImpPtr<aris::plan::Plan::Imp> aris::plan::Plan::imp_[m[K’ is private within this context
+  115 |                                 [01;31m[Kimp_[m[K->init = true;
+      |                                 [01;31m[K^~~~[m[K
+In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:197:41:[m[K [01;36m[Knote: [m[Kdeclared private here
+  197 |                 aris::core::ImpPtr<Imp> [01;36m[Kimp_[m[K;
+      |                                         [01;36m[K^~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:115:37:[m[K [01;31m[Kerror: [m[Kinvalid use of incomplete type ‘[01m[Kstruct aris::plan::Plan::Imp[m[K’
+  115 |                                 imp_[01;31m[K->[m[Kinit = true;
+      |                                     [01;31m[K^~[m[K
+In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:196:24:[m[K [01;36m[Knote: [m[Kforward declaration of ‘[01m[Kstruct aris::plan::Plan::Imp[m[K’
+  196 |                 struct [01;36m[KImp[m[K;
+      |                        [01;36m[K^~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:117:33:[m[K [01;31m[Kerror: [m[K‘[01m[Karis::core::ImpPtr<aris::plan::Plan::Imp> aris::plan::Plan::imp_[m[K’ is private within this context
+  117 |                                 [01;31m[Kimp_[m[K->start_count = count();
+      |                                 [01;31m[K^~~~[m[K
+In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:197:41:[m[K [01;36m[Knote: [m[Kdeclared private here
+  197 |                 aris::core::ImpPtr<Imp> [01;36m[Kimp_[m[K;
+      |                                         [01;36m[K^~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:117:37:[m[K [01;31m[Kerror: [m[Kinvalid use of incomplete type ‘[01m[Kstruct aris::plan::Plan::Imp[m[K’
+  117 |                                 imp_[01;31m[K->[m[Kstart_count = count();
+      |                                     [01;31m[K^~[m[K
+In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:196:24:[m[K [01;36m[Knote: [m[Kforward declaration of ‘[01m[Kstruct aris::plan::Plan::Imp[m[K’
+  196 |                 struct [01;36m[KImp[m[K;
+      |                        [01;36m[K^~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:118:36:[m[K [01;31m[Kerror: [m[K‘[01m[Karis::core::ImpPtr<aris::plan::Plan::Imp> aris::plan::Plan::imp_[m[K’ is private within this context
+  118 |                                 if([01;31m[Kimp_[m[K->m_ == 0)
+      |                                    [01;31m[K^~~~[m[K
+In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:197:41:[m[K [01;36m[Knote: [m[Kdeclared private here
+  197 |                 aris::core::ImpPtr<Imp> [01;36m[Kimp_[m[K;
+      |                                         [01;36m[K^~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:118:40:[m[K [01;31m[Kerror: [m[Kinvalid use of incomplete type ‘[01m[Kstruct aris::plan::Plan::Imp[m[K’
+  118 |                                 if(imp_[01;31m[K->[m[Km_ == 0)
+      |                                        [01;31m[K^~[m[K
+In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:196:24:[m[K [01;36m[Knote: [m[Kforward declaration of ‘[01m[Kstruct aris::plan::Plan::Imp[m[K’
+  196 |                 struct [01;36m[KImp[m[K;
+      |                        [01;36m[K^~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:122:51:[m[K [01;31m[Kerror: [m[K‘[01m[Karis::core::ImpPtr<aris::plan::Plan::Imp> aris::plan::Plan::imp_[m[K’ is private within this context
+  122 |                                         eeA1.getP([01;31m[Kimp_[m[K->init_pos);
+      |                                                   [01;31m[K^~~~[m[K
+In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:197:41:[m[K [01;36m[Knote: [m[Kdeclared private here
+  197 |                 aris::core::ImpPtr<Imp> [01;36m[Kimp_[m[K;
+      |                                         [01;36m[K^~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:122:55:[m[K [01;31m[Kerror: [m[Kinvalid use of incomplete type ‘[01m[Kstruct aris::plan::Plan::Imp[m[K’
+  122 |                                         eeA1.getP(imp_[01;31m[K->[m[Kinit_pos);
+      |                                                       [01;31m[K^~[m[K
+In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:196:24:[m[K [01;36m[Knote: [m[Kforward declaration of ‘[01m[Kstruct aris::plan::Plan::Imp[m[K’
+  196 |                 struct [01;36m[KImp[m[K;
+      |                        [01;36m[K^~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:124:41:[m[K [01;31m[Kerror: [m[K‘[01m[Karis::core::ImpPtr<aris::plan::Plan::Imp> aris::plan::Plan::imp_[m[K’ is private within this context
+  124 |                                 else if([01;31m[Kimp_[m[K->m_ == 1)
+      |                                         [01;31m[K^~~~[m[K
+In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:197:41:[m[K [01;36m[Knote: [m[Kdeclared private here
+  197 |                 aris::core::ImpPtr<Imp> [01;36m[Kimp_[m[K;
+      |                                         [01;36m[K^~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:124:45:[m[K [01;31m[Kerror: [m[Kinvalid use of incomplete type ‘[01m[Kstruct aris::plan::Plan::Imp[m[K’
+  124 |                                 else if(imp_[01;31m[K->[m[Km_ == 1)
+      |                                             [01;31m[K^~[m[K
+In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:196:24:[m[K [01;36m[Knote: [m[Kforward declaration of ‘[01m[Kstruct aris::plan::Plan::Imp[m[K’
+  196 |                 struct [01;36m[KImp[m[K;
+      |                        [01;36m[K^~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:128:51:[m[K [01;31m[Kerror: [m[K‘[01m[Karis::core::ImpPtr<aris::plan::Plan::Imp> aris::plan::Plan::imp_[m[K’ is private within this context
+  128 |                                         eeA2.getP([01;31m[Kimp_[m[K->init_pos);
+      |                                                   [01;31m[K^~~~[m[K
+In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:197:41:[m[K [01;36m[Knote: [m[Kdeclared private here
+  197 |                 aris::core::ImpPtr<Imp> [01;36m[Kimp_[m[K;
+      |                                         [01;36m[K^~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:128:55:[m[K [01;31m[Kerror: [m[Kinvalid use of incomplete type ‘[01m[Kstruct aris::plan::Plan::Imp[m[K’
+  128 |                                         eeA2.getP(imp_[01;31m[K->[m[Kinit_pos);
+      |                                                       [01;31m[K^~[m[K
+In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:196:24:[m[K [01;36m[Knote: [m[Kforward declaration of ‘[01m[Kstruct aris::plan::Plan::Imp[m[K’
+  196 |                 struct [01;36m[KImp[m[K;
+      |                        [01;36m[K^~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:140:51:[m[K [01;31m[Kerror: [m[K‘[01m[Karis::core::ImpPtr<aris::plan::Plan::Imp> aris::plan::Plan::imp_[m[K’ is private within this context
+  140 |                         current_count = count() - [01;31m[Kimp_[m[K->start_count;
+      |                                                   [01;31m[K^~~~[m[K
+In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:197:41:[m[K [01;36m[Knote: [m[Kdeclared private here
+  197 |                 aris::core::ImpPtr<Imp> [01;36m[Kimp_[m[K;
+      |                                         [01;36m[K^~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:140:55:[m[K [01;31m[Kerror: [m[Kinvalid use of incomplete type ‘[01m[Kstruct aris::plan::Plan::Imp[m[K’
+  140 |                         current_count = count() - imp_[01;31m[K->[m[Kstart_count;
+      |                                                       [01;31m[K^~[m[K
+In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:196:24:[m[K [01;36m[Knote: [m[Kforward declaration of ‘[01m[Kstruct aris::plan::Plan::Imp[m[K’
+  196 |                 struct [01;36m[KImp[m[K;
+      |                        [01;36m[K^~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:142:25:[m[K [01;31m[Kerror: [m[K‘[01m[KTCurve[m[K’ was not declared in this scope
+  142 |                         [01;31m[KTCurve[m[K c1(0.01,0.008,0.02);
+      |                         [01;31m[K^~~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:143:25:[m[K [01;31m[Kerror: [m[K‘[01m[Kc1[m[K’ was not declared in this scope; did you mean ‘[01m[Ky1[m[K’?
+  143 |                         [01;31m[Kc1[m[K.getCurveParam();
+      |                         [01;31m[K^~[m[K
+      |                         [32m[Ky1[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:147:35:[m[K [01;31m[Kerror: [m[K‘[01m[Karis::core::ImpPtr<aris::plan::Plan::Imp> aris::plan::Plan::imp_[m[K’ is private within this context
+  147 |                         std::copy([01;31m[Kimp_[m[K->init_pos, imp_->init_pos + 6, target_pos);
+      |                                   [01;31m[K^~~~[m[K
+In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:197:41:[m[K [01;36m[Knote: [m[Kdeclared private here
+  197 |                 aris::core::ImpPtr<Imp> [01;36m[Kimp_[m[K;
+      |                                         [01;36m[K^~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:147:39:[m[K [01;31m[Kerror: [m[Kinvalid use of incomplete type ‘[01m[Kstruct aris::plan::Plan::Imp[m[K’
+  147 |                         std::copy(imp_[01;31m[K->[m[Kinit_pos, imp_->init_pos + 6, target_pos);
+      |                                       [01;31m[K^~[m[K
+In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:196:24:[m[K [01;36m[Knote: [m[Kforward declaration of ‘[01m[Kstruct aris::plan::Plan::Imp[m[K’
+  196 |                 struct [01;36m[KImp[m[K;
+      |                        [01;36m[K^~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:147:51:[m[K [01;31m[Kerror: [m[K‘[01m[Karis::core::ImpPtr<aris::plan::Plan::Imp> aris::plan::Plan::imp_[m[K’ is private within this context
+  147 |                         std::copy(imp_->init_pos, [01;31m[Kimp_[m[K->init_pos + 6, target_pos);
+      |                                                   [01;31m[K^~~~[m[K
+In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:197:41:[m[K [01;36m[Knote: [m[Kdeclared private here
+  197 |                 aris::core::ImpPtr<Imp> [01;36m[Kimp_[m[K;
+      |                                         [01;36m[K^~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:147:55:[m[K [01;31m[Kerror: [m[Kinvalid use of incomplete type ‘[01m[Kstruct aris::plan::Plan::Imp[m[K’
+  147 |                         std::copy(imp_->init_pos, imp_[01;31m[K->[m[Kinit_pos + 6, target_pos);
+      |                                                       [01;31m[K^~[m[K
+In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:196:24:[m[K [01;36m[Knote: [m[Kforward declaration of ‘[01m[Kstruct aris::plan::Plan::Imp[m[K’
+  196 |                 struct [01;36m[KImp[m[K;
+      |                        [01;36m[K^~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:154:28:[m[K [01;31m[Kerror: [m[K‘[01m[Karis::core::ImpPtr<aris::plan::Plan::Imp> aris::plan::Plan::imp_[m[K’ is private within this context
+  154 |                         if([01;31m[Kimp_[m[K->m_ == 0)
+      |                            [01;31m[K^~~~[m[K
+In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:197:41:[m[K [01;36m[Knote: [m[Kdeclared private here
+  197 |                 aris::core::ImpPtr<Imp> [01;36m[Kimp_[m[K;
+      |                                         [01;36m[K^~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:154:32:[m[K [01;31m[Kerror: [m[Kinvalid use of incomplete type ‘[01m[Kstruct aris::plan::Plan::Imp[m[K’
+  154 |                         if(imp_[01;31m[K->[m[Km_ == 0)
+      |                                [01;31m[K^~[m[K
+In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:196:24:[m[K [01;36m[Knote: [m[Kforward declaration of ‘[01m[Kstruct aris::plan::Plan::Imp[m[K’
+  196 |                 struct [01;36m[KImp[m[K;
+      |                        [01;36m[K^~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:156:62:[m[K [01;31m[Kerror: [m[K‘[01m[Karis::core::ImpPtr<aris::plan::Plan::Imp> aris::plan::Plan::imp_[m[K’ is private within this context
+  156 |                                 saMove(target_pos, model_a1, [01;31m[Kimp_[m[K->m_);
+      |                                                              [01;31m[K^~~~[m[K
+In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:197:41:[m[K [01;36m[Knote: [m[Kdeclared private here
+  197 |                 aris::core::ImpPtr<Imp> [01;36m[Kimp_[m[K;
+      |                                         [01;36m[K^~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:156:66:[m[K [01;31m[Kerror: [m[Kinvalid use of incomplete type ‘[01m[Kstruct aris::plan::Plan::Imp[m[K’
+  156 |                                 saMove(target_pos, model_a1, imp_[01;31m[K->[m[Km_);
+      |                                                                  [01;31m[K^~[m[K
+In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:196:24:[m[K [01;36m[Knote: [m[Kforward declaration of ‘[01m[Kstruct aris::plan::Plan::Imp[m[K’
+  196 |                 struct [01;36m[KImp[m[K;
+      |                        [01;36m[K^~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:158:33:[m[K [01;31m[Kerror: [m[K‘[01m[Karis::core::ImpPtr<aris::plan::Plan::Imp> aris::plan::Plan::imp_[m[K’ is private within this context
+  158 |                         else if([01;31m[Kimp_[m[K->m_ == 1)
+      |                                 [01;31m[K^~~~[m[K
+In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:197:41:[m[K [01;36m[Knote: [m[Kdeclared private here
+  197 |                 aris::core::ImpPtr<Imp> [01;36m[Kimp_[m[K;
+      |                                         [01;36m[K^~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:158:37:[m[K [01;31m[Kerror: [m[Kinvalid use of incomplete type ‘[01m[Kstruct aris::plan::Plan::Imp[m[K’
+  158 |                         else if(imp_[01;31m[K->[m[Km_ == 1)
+      |                                     [01;31m[K^~[m[K
+In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:196:24:[m[K [01;36m[Knote: [m[Kforward declaration of ‘[01m[Kstruct aris::plan::Plan::Imp[m[K’
+  196 |                 struct [01;36m[KImp[m[K;
+      |                        [01;36m[K^~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:160:62:[m[K [01;31m[Kerror: [m[K‘[01m[Karis::core::ImpPtr<aris::plan::Plan::Imp> aris::plan::Plan::imp_[m[K’ is private within this context
+  160 |                                 saMove(target_pos, model_a2, [01;31m[Kimp_[m[K->m_);
+      |                                                              [01;31m[K^~~~[m[K
+In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:197:41:[m[K [01;36m[Knote: [m[Kdeclared private here
+  197 |                 aris::core::ImpPtr<Imp> [01;36m[Kimp_[m[K;
+      |                                         [01;36m[K^~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:160:66:[m[K [01;31m[Kerror: [m[Kinvalid use of incomplete type ‘[01m[Kstruct aris::plan::Plan::Imp[m[K’
+  160 |                                 saMove(target_pos, model_a2, imp_[01;31m[K->[m[Km_);
+      |                                                                  [01;31m[K^~[m[K
+In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/plan.hpp:7[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:4[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[01m[K/usr/aris/aris-2.3.10.240826/include/aris/plan/root.hpp:196:24:[m[K [01;36m[Knote: [m[Kforward declaration of ‘[01m[Kstruct aris::plan::Plan::Imp[m[K’
+  196 |                 struct [01;36m[KImp[m[K;
+      |                        [01;36m[K^~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:[m[K At global scope:
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:169:45:[m[K [01;31m[Kerror: [m[Kdefinition of ‘[01m[KMoveL::MoveL(const string&)[m[K’ is not in namespace enclosing ‘[01m[KMoveL[m[K’ [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+  169 |         MoveL::MoveL(const std::string& name[01;31m[K)[m[K
+      |                                             [01;31m[K^[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:178:23:[m[K [01;31m[Kerror: [m[Kdefinition of ‘[01m[KMoveL::~MoveL()[m[K’ is not in namespace enclosing ‘[01m[KMoveL[m[K’ [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+  178 |         MoveL::~MoveL([01;31m[K)[m[K = default;
+      |                       [01;31m[K^[m[K
+gmake[2]: *** [CMakeFiles/a10_dual.dir/build.make:160：CMakeFiles/a10_dual.dir/src/movel.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/a10_dual.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

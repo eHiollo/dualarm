@@ -1,0 +1,8 @@
+[31mCMake Error at CMakeLists.txt:58:
+  Parse error.  Expected a command name, got unquoted argument with text
+  "ament_lint_auto_/aris/arisfind_test_dependencies".
+
+[0m
+-- Configuring incomplete, errors occurred!
+See also "/home/allen/ros2_ws/build/a10_dual/CMakeFiles/CMakeOutput.log".
+gmake: *** [Makefile:402：cmake_check_build_system] 错误 1

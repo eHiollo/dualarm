@@ -1,0 +1,18 @@
+[0.012s] Invoking command in '/home/allen/ros2_ws/build/a10_dual': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/allen/ros2_ws/build/a10_dual -- -j16 -l16
+[0.041s] [35m[1mConsolidate compiler generated dependencies of target a10_dual[0m
+[0.059s] [ 12%] [32mBuilding CXX object CMakeFiles/a10_dual.dir/src/movel.cpp.o[0m
+[1.232s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:[m[K In member function ‘[01m[Kvirtual void my_cmd::MoveLL::prepareNrt()[m[K’:
+[1.232s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:46:42:[m[K [01;31m[Kerror: [m[K‘[01m[Kx[m[K’ was not declared in this scope
+[1.232s]    46 |                 mout() << "x y z is :"<< [01;31m[Kx[m[K << y << z << std::endl;
+[1.232s]       |                                          [01;31m[K^[m[K
+[1.236s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:46:47:[m[K [01;31m[Kerror: [m[K‘[01m[Ky[m[K’ was not declared in this scope; did you mean ‘[01m[Kyn[m[K’?
+[1.236s]    46 |                 mout() << "x y z is :"<< x << [01;31m[Ky[m[K << z << std::endl;
+[1.236s]       |                                               [01;31m[K^[m[K
+[1.236s]       |                                               [32m[Kyn[m[K
+[1.236s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:46:52:[m[K [01;31m[Kerror: [m[K‘[01m[Kz[m[K’ was not declared in this scope
+[1.236s]    46 |                 mout() << "x y z is :"<< x << y << [01;31m[Kz[m[K << std::endl;
+[1.236s]       |                                                    [01;31m[K^[m[K
+[1.623s] gmake[2]: *** [CMakeFiles/a10_dual.dir/build.make:160：CMakeFiles/a10_dual.dir/src/movel.cpp.o] 错误 1
+[1.623s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/a10_dual.dir/all] 错误 2
+[1.624s] gmake: *** [Makefile:146：all] 错误 2
+[1.626s] Invoked command in '/home/allen/ros2_ws/build/a10_dual' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/allen/ros2_ws/build/a10_dual -- -j16 -l16

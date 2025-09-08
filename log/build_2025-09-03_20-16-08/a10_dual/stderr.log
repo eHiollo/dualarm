@@ -1,0 +1,23 @@
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:[m[K In member function ‘[01m[Kvirtual void my_cmd::MoveLL::prepareNrt()[m[K’:
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:59:31:[m[K [01;31m[Kerror: [m[Kinvalid conversion from ‘[01m[Karis::dynamic::ModelBase*[m[K’ to ‘[01m[Karis::dynamic::MultiModel*[m[K’ [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+   59 |                 robot->arm1 = [01;31m[Kdynamic_cast<aris::dynamic::ModelBase*>(&robot->dualArm->subModels().at(0))[m[K;
+      |                               [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+      |                               [01;31m[K|[m[K
+      |                               [01;31m[Karis::dynamic::ModelBase*[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:60:31:[m[K [01;31m[Kerror: [m[Kinvalid conversion from ‘[01m[Karis::dynamic::ModelBase*[m[K’ to ‘[01m[Karis::dynamic::MultiModel*[m[K’ [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+   60 |                 robot->arm2 = [01;31m[Kdynamic_cast<aris::dynamic::ModelBase*>(&robot->dualArm->subModels().at(1))[m[K;
+      |                               [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+      |                               [01;31m[K|[m[K
+      |                               [01;31m[Karis::dynamic::ModelBase*[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:[m[K In member function ‘[01m[Kvirtual int my_cmd::MoveLL::executeRT()[m[K’:
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:94:25:[m[K [01;31m[Kerror: [m[K‘[01m[Kmodel_a1[m[K’ was not declared in this scope; did you mean ‘[01m[KmodelBase[m[K’?
+   94 |                         [01;31m[Kmodel_a1[m[K->setOutputPos(robot->target_pos);
+      |                         [01;31m[K^~~~~~~~[m[K
+      |                         [32m[KmodelBase[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:101:48:[m[K [01;31m[Kerror: [m[K‘[01m[Karm1_input_angle[m[K’ was not declared in this scope; did you mean ‘[01m[Karm1_input_pos[m[K’?
+  101 |                         model_a1->getOutputPos([01;31m[Karm1_input_angle[m[K);
+      |                                                [01;31m[K^~~~~~~~~~~~~~~~[m[K
+      |                                                [32m[Karm1_input_pos[m[K
+gmake[2]: *** [CMakeFiles/a10_dual.dir/build.make:160：CMakeFiles/a10_dual.dir/src/movel.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/a10_dual.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

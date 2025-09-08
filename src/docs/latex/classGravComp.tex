@@ -1,0 +1,107 @@
+\hypertarget{classGravComp}{}\doxysection{Grav\+Comp Class Reference}
+\label{classGravComp}\index{GravComp@{GravComp}}
+
+
+{\ttfamily \#include $<$gravcomp.\+hpp$>$}
+
+
+
+Collaboration diagram for Grav\+Comp\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=194pt]{classGravComp__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+auto \mbox{\hyperlink{classGravComp_a7dcb060125c084f2fd45a2e91a4e0ecb}{get\+Torque\+Vector}} (double force\+\_\+data1\+\_\+\mbox{[}6\mbox{]}, double force\+\_\+data2\+\_\+\mbox{[}6\mbox{]}, double force\+\_\+data3\+\_\+\mbox{[}6\mbox{]}, double torque\+\_\+vector\+\_\+\mbox{[}9\mbox{]}) -\/$>$ void
+\item 
+auto \mbox{\hyperlink{classGravComp_a4abb470dc20036e2502d0303e4d40d12}{get\+Force\+Vector}} (double force\+\_\+data1\+\_\+\mbox{[}6\mbox{]}, double force\+\_\+data2\+\_\+\mbox{[}6\mbox{]}, double force\+\_\+data3\+\_\+\mbox{[}6\mbox{]}, double force\+\_\+vector\+\_\+\mbox{[}9\mbox{]}) -\/$>$ void
+\item 
+auto \mbox{\hyperlink{classGravComp_a76dc2afcb984d73b74ae653ee5c23eb1}{get\+FMatrix}} (double force\+\_\+data1\+\_\+\mbox{[}6\mbox{]}, double force\+\_\+data2\+\_\+\mbox{[}6\mbox{]}, double force\+\_\+data3\+\_\+\mbox{[}6\mbox{]}, double f\+\_\+matrix\+\_\+\mbox{[}54\mbox{]}) -\/$>$ void
+\item 
+auto \mbox{\hyperlink{classGravComp_aca1edfb426663b0d1272b3bbed830c2d}{get\+RMatrix}} (double pose\+\_\+matrix1\+\_\+\mbox{[}9\mbox{]}, double pose\+\_\+matrix2\+\_\+\mbox{[}9\mbox{]}, double pose\+\_\+matrix3\+\_\+\mbox{[}9\mbox{]}, double r\+\_\+matrix\+\_\+\mbox{[}54\mbox{]}) -\/$>$ void
+\item 
+auto \mbox{\hyperlink{classGravComp_a56aca026338934d27b827f0667e1c675}{get\+PLMatrix}} (double f\+\_\+r\+\_\+matrix\+\_\+\mbox{[}54\mbox{]}, double torque\+\_\+force\+\_\+data\+\_\+\mbox{[}9\mbox{]}, double P\+\_\+L\mbox{[}6\mbox{]}) -\/$>$ void
+\item 
+auto \mbox{\hyperlink{classGravComp_a05ddf37a55d7ea1abc755d676a276fb6}{get\+Comp\+FT}} (double current\+\_\+pose\+\_\+\mbox{[}16\mbox{]}, double L\+\_\+\mbox{[}6\mbox{]}, double P\+\_\+\mbox{[}6\mbox{]}, double comp\+\_\+f\+\_\+\mbox{[}6\mbox{]}) -\/$>$ void
+\item 
+auto \mbox{\hyperlink{classGravComp_a23e6080155e96f4a4aa6d3e4d383caf8}{save\+PLVector}} (const double P1\+\_\+\mbox{[}6\mbox{]}, const double L1\+\_\+\mbox{[}6\mbox{]}, const double P2\+\_\+\mbox{[}6\mbox{]}, const double L2\+\_\+\mbox{[}6\mbox{]}) -\/$>$ void
+\item 
+auto \mbox{\hyperlink{classGravComp_af83a20780eb5fc02a7d6a4e3f7ecbd8d}{load\+PLVector}} (double P1\+\_\+\mbox{[}6\mbox{]}, double L1\+\_\+\mbox{[}6\mbox{]}, double P2\+\_\+\mbox{[}6\mbox{]}, double L2\+\_\+\mbox{[}6\mbox{]}) -\/$>$ void
+\item 
+auto \mbox{\hyperlink{classGravComp_a6dc39f5d1e41a64cca6334484cf85713}{save\+Init\+Force}} (const double arm1\+\_\+init\+\_\+force\+\_\+\mbox{[}6\mbox{]}, const double arm2\+\_\+init\+\_\+force\+\_\+\mbox{[}6\mbox{]}) -\/$>$ void
+\item 
+auto \mbox{\hyperlink{classGravComp_a710cf3a40b247658d9f5746805d0c1d6}{load\+Init\+Force}} (double arm1\+\_\+init\+\_\+force\+\_\+\mbox{[}6\mbox{]}, double arm2\+\_\+init\+\_\+force\+\_\+\mbox{[}6\mbox{]}) -\/$>$ void
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classGravComp_a05ddf37a55d7ea1abc755d676a276fb6}\label{classGravComp_a05ddf37a55d7ea1abc755d676a276fb6}} 
+\index{GravComp@{GravComp}!getCompFT@{getCompFT}}
+\index{getCompFT@{getCompFT}!GravComp@{GravComp}}
+\doxysubsubsection{\texorpdfstring{getCompFT()}{getCompFT()}}
+{\footnotesize\ttfamily auto Grav\+Comp\+::get\+Comp\+FT (\begin{DoxyParamCaption}\item[{double}]{current\+\_\+pose\+\_\+\mbox{[}16\mbox{]},  }\item[{double}]{L\+\_\+\mbox{[}6\mbox{]},  }\item[{double}]{P\+\_\+\mbox{[}6\mbox{]},  }\item[{double}]{comp\+\_\+f\+\_\+\mbox{[}6\mbox{]} }\end{DoxyParamCaption}) -\/$>$ void}
+
+\mbox{\Hypertarget{classGravComp_a76dc2afcb984d73b74ae653ee5c23eb1}\label{classGravComp_a76dc2afcb984d73b74ae653ee5c23eb1}} 
+\index{GravComp@{GravComp}!getFMatrix@{getFMatrix}}
+\index{getFMatrix@{getFMatrix}!GravComp@{GravComp}}
+\doxysubsubsection{\texorpdfstring{getFMatrix()}{getFMatrix()}}
+{\footnotesize\ttfamily auto Grav\+Comp\+::get\+FMatrix (\begin{DoxyParamCaption}\item[{double}]{force\+\_\+data1\+\_\+\mbox{[}6\mbox{]},  }\item[{double}]{force\+\_\+data2\+\_\+\mbox{[}6\mbox{]},  }\item[{double}]{force\+\_\+data3\+\_\+\mbox{[}6\mbox{]},  }\item[{double}]{f\+\_\+matrix\+\_\+\mbox{[}54\mbox{]} }\end{DoxyParamCaption}) -\/$>$ void}
+
+\mbox{\Hypertarget{classGravComp_a4abb470dc20036e2502d0303e4d40d12}\label{classGravComp_a4abb470dc20036e2502d0303e4d40d12}} 
+\index{GravComp@{GravComp}!getForceVector@{getForceVector}}
+\index{getForceVector@{getForceVector}!GravComp@{GravComp}}
+\doxysubsubsection{\texorpdfstring{getForceVector()}{getForceVector()}}
+{\footnotesize\ttfamily auto Grav\+Comp\+::get\+Force\+Vector (\begin{DoxyParamCaption}\item[{double}]{force\+\_\+data1\+\_\+\mbox{[}6\mbox{]},  }\item[{double}]{force\+\_\+data2\+\_\+\mbox{[}6\mbox{]},  }\item[{double}]{force\+\_\+data3\+\_\+\mbox{[}6\mbox{]},  }\item[{double}]{force\+\_\+vector\+\_\+\mbox{[}9\mbox{]} }\end{DoxyParamCaption}) -\/$>$ void}
+
+\mbox{\Hypertarget{classGravComp_a56aca026338934d27b827f0667e1c675}\label{classGravComp_a56aca026338934d27b827f0667e1c675}} 
+\index{GravComp@{GravComp}!getPLMatrix@{getPLMatrix}}
+\index{getPLMatrix@{getPLMatrix}!GravComp@{GravComp}}
+\doxysubsubsection{\texorpdfstring{getPLMatrix()}{getPLMatrix()}}
+{\footnotesize\ttfamily auto Grav\+Comp\+::get\+PLMatrix (\begin{DoxyParamCaption}\item[{double}]{f\+\_\+r\+\_\+matrix\+\_\+\mbox{[}54\mbox{]},  }\item[{double}]{torque\+\_\+force\+\_\+data\+\_\+\mbox{[}9\mbox{]},  }\item[{double}]{P\+\_\+L\mbox{[}6\mbox{]} }\end{DoxyParamCaption}) -\/$>$ void}
+
+\mbox{\Hypertarget{classGravComp_aca1edfb426663b0d1272b3bbed830c2d}\label{classGravComp_aca1edfb426663b0d1272b3bbed830c2d}} 
+\index{GravComp@{GravComp}!getRMatrix@{getRMatrix}}
+\index{getRMatrix@{getRMatrix}!GravComp@{GravComp}}
+\doxysubsubsection{\texorpdfstring{getRMatrix()}{getRMatrix()}}
+{\footnotesize\ttfamily auto Grav\+Comp\+::get\+RMatrix (\begin{DoxyParamCaption}\item[{double}]{pose\+\_\+matrix1\+\_\+\mbox{[}9\mbox{]},  }\item[{double}]{pose\+\_\+matrix2\+\_\+\mbox{[}9\mbox{]},  }\item[{double}]{pose\+\_\+matrix3\+\_\+\mbox{[}9\mbox{]},  }\item[{double}]{r\+\_\+matrix\+\_\+\mbox{[}54\mbox{]} }\end{DoxyParamCaption}) -\/$>$ void}
+
+\mbox{\Hypertarget{classGravComp_a7dcb060125c084f2fd45a2e91a4e0ecb}\label{classGravComp_a7dcb060125c084f2fd45a2e91a4e0ecb}} 
+\index{GravComp@{GravComp}!getTorqueVector@{getTorqueVector}}
+\index{getTorqueVector@{getTorqueVector}!GravComp@{GravComp}}
+\doxysubsubsection{\texorpdfstring{getTorqueVector()}{getTorqueVector()}}
+{\footnotesize\ttfamily auto Grav\+Comp\+::get\+Torque\+Vector (\begin{DoxyParamCaption}\item[{double}]{force\+\_\+data1\+\_\+\mbox{[}6\mbox{]},  }\item[{double}]{force\+\_\+data2\+\_\+\mbox{[}6\mbox{]},  }\item[{double}]{force\+\_\+data3\+\_\+\mbox{[}6\mbox{]},  }\item[{double}]{torque\+\_\+vector\+\_\+\mbox{[}9\mbox{]} }\end{DoxyParamCaption}) -\/$>$ void}
+
+\mbox{\Hypertarget{classGravComp_a710cf3a40b247658d9f5746805d0c1d6}\label{classGravComp_a710cf3a40b247658d9f5746805d0c1d6}} 
+\index{GravComp@{GravComp}!loadInitForce@{loadInitForce}}
+\index{loadInitForce@{loadInitForce}!GravComp@{GravComp}}
+\doxysubsubsection{\texorpdfstring{loadInitForce()}{loadInitForce()}}
+{\footnotesize\ttfamily auto Grav\+Comp\+::load\+Init\+Force (\begin{DoxyParamCaption}\item[{double}]{arm1\+\_\+init\+\_\+force\+\_\+\mbox{[}6\mbox{]},  }\item[{double}]{arm2\+\_\+init\+\_\+force\+\_\+\mbox{[}6\mbox{]} }\end{DoxyParamCaption}) -\/$>$ void}
+
+\mbox{\Hypertarget{classGravComp_af83a20780eb5fc02a7d6a4e3f7ecbd8d}\label{classGravComp_af83a20780eb5fc02a7d6a4e3f7ecbd8d}} 
+\index{GravComp@{GravComp}!loadPLVector@{loadPLVector}}
+\index{loadPLVector@{loadPLVector}!GravComp@{GravComp}}
+\doxysubsubsection{\texorpdfstring{loadPLVector()}{loadPLVector()}}
+{\footnotesize\ttfamily auto Grav\+Comp\+::load\+PLVector (\begin{DoxyParamCaption}\item[{double}]{P1\+\_\+\mbox{[}6\mbox{]},  }\item[{double}]{L1\+\_\+\mbox{[}6\mbox{]},  }\item[{double}]{P2\+\_\+\mbox{[}6\mbox{]},  }\item[{double}]{L2\+\_\+\mbox{[}6\mbox{]} }\end{DoxyParamCaption}) -\/$>$ void}
+
+\mbox{\Hypertarget{classGravComp_a6dc39f5d1e41a64cca6334484cf85713}\label{classGravComp_a6dc39f5d1e41a64cca6334484cf85713}} 
+\index{GravComp@{GravComp}!saveInitForce@{saveInitForce}}
+\index{saveInitForce@{saveInitForce}!GravComp@{GravComp}}
+\doxysubsubsection{\texorpdfstring{saveInitForce()}{saveInitForce()}}
+{\footnotesize\ttfamily auto Grav\+Comp\+::save\+Init\+Force (\begin{DoxyParamCaption}\item[{const double}]{arm1\+\_\+init\+\_\+force\+\_\+\mbox{[}6\mbox{]},  }\item[{const double}]{arm2\+\_\+init\+\_\+force\+\_\+\mbox{[}6\mbox{]} }\end{DoxyParamCaption}) -\/$>$ void}
+
+\mbox{\Hypertarget{classGravComp_a23e6080155e96f4a4aa6d3e4d383caf8}\label{classGravComp_a23e6080155e96f4a4aa6d3e4d383caf8}} 
+\index{GravComp@{GravComp}!savePLVector@{savePLVector}}
+\index{savePLVector@{savePLVector}!GravComp@{GravComp}}
+\doxysubsubsection{\texorpdfstring{savePLVector()}{savePLVector()}}
+{\footnotesize\ttfamily auto Grav\+Comp\+::save\+PLVector (\begin{DoxyParamCaption}\item[{const double}]{P1\+\_\+\mbox{[}6\mbox{]},  }\item[{const double}]{L1\+\_\+\mbox{[}6\mbox{]},  }\item[{const double}]{P2\+\_\+\mbox{[}6\mbox{]},  }\item[{const double}]{L2\+\_\+\mbox{[}6\mbox{]} }\end{DoxyParamCaption}) -\/$>$ void}
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+a10\+\_\+dual/src/\mbox{\hyperlink{gravcomp_8hpp}{gravcomp.\+hpp}}\item 
+a10\+\_\+dual/src/\mbox{\hyperlink{gravcomp_8cpp}{gravcomp.\+cpp}}\end{DoxyCompactItemize}

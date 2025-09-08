@@ -1,0 +1,132 @@
+\hypertarget{classArisNode}{}\doxysection{Aris\+Node Class Reference}
+\label{classArisNode}\index{ArisNode@{ArisNode}}
+
+
+{\ttfamily \#include $<$aris\+\_\+node.\+hpp$>$}
+
+
+
+Inheritance diagram for Aris\+Node\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=220pt]{classArisNode__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Aris\+Node\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=220pt]{classArisNode__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classArisNode_a9febf086b4c1a01bbed7caa984fd8082}{Aris\+Node}} (std\+::string name)
+\item 
+void \mbox{\hyperlink{classArisNode_aa5c19463167bafef20f262e9b05051f1}{init\+Ros2}} ()
+\item 
+void \mbox{\hyperlink{classArisNode_ab0fb765f2955f236af4bde4018c5b7bc}{cmd\+Line\+Function}} ()
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+aris\+::server\+::\+Control\+Server \& \mbox{\hyperlink{classArisNode_a6be3e4a3344ee733d3a2aebf9a94cb8b}{cs\+\_\+}}
+\item 
+double \mbox{\hyperlink{classArisNode_aeabf5734fb34f72dbdb6bb0fd0d29f2b}{joint\+\_\+pos\+\_\+fdb\+\_\+}} \mbox{[}12\mbox{]}
+\item 
+double \mbox{\hyperlink{classArisNode_a8398d5359266394f17af2fc59538969b}{joint\+\_\+vel\+\_\+fdb\+\_\+}} \mbox{[}12\mbox{]}
+\item 
+double \mbox{\hyperlink{classArisNode_ae0d6793a89d61ec3e8f78409781fe40f}{joint\+\_\+tor\+\_\+fdb\+\_\+}} \mbox{[}12\mbox{]}
+\item 
+sensor\+\_\+msgs\+::msg\+::\+Joint\+State \mbox{\hyperlink{classArisNode_a09cc77789924e84e134f8d1d6bdd4633}{msg\+\_\+joint\+\_\+state\+\_\+}}
+\item 
+rclcpp\+::\+Publisher$<$ sensor\+\_\+msgs\+::msg\+::\+Joint\+State $>$\+::Shared\+Ptr \mbox{\hyperlink{classArisNode_aaf61c77ba16d0e337e677d12376ce22a}{publisher\+\_\+joint\+\_\+state\+\_\+}}
+\item 
+rclcpp\+::\+Timer\+Base\+::\+Shared\+Ptr \mbox{\hyperlink{classArisNode_a2775290d7c0b2d682b855d32ecc9b5d7}{timer\+\_\+pub\+\_\+joint\+\_\+state\+\_\+}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classArisNode_a9febf086b4c1a01bbed7caa984fd8082}\label{classArisNode_a9febf086b4c1a01bbed7caa984fd8082}} 
+\index{ArisNode@{ArisNode}!ArisNode@{ArisNode}}
+\index{ArisNode@{ArisNode}!ArisNode@{ArisNode}}
+\doxysubsubsection{\texorpdfstring{ArisNode()}{ArisNode()}}
+{\footnotesize\ttfamily Aris\+Node\+::\+Aris\+Node (\begin{DoxyParamCaption}\item[{std\+::string}]{name }\end{DoxyParamCaption})}
+
+Here is the call graph for this function\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=334pt]{classArisNode_a9febf086b4c1a01bbed7caa984fd8082_cgraph}
+\end{center}
+\end{figure}
+
+
+\doxysubsection{Member Function Documentation}
+\mbox{\Hypertarget{classArisNode_ab0fb765f2955f236af4bde4018c5b7bc}\label{classArisNode_ab0fb765f2955f236af4bde4018c5b7bc}} 
+\index{ArisNode@{ArisNode}!cmdLineFunction@{cmdLineFunction}}
+\index{cmdLineFunction@{cmdLineFunction}!ArisNode@{ArisNode}}
+\doxysubsubsection{\texorpdfstring{cmdLineFunction()}{cmdLineFunction()}}
+{\footnotesize\ttfamily void Aris\+Node\+::cmd\+Line\+Function (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{classArisNode_aa5c19463167bafef20f262e9b05051f1}\label{classArisNode_aa5c19463167bafef20f262e9b05051f1}} 
+\index{ArisNode@{ArisNode}!initRos2@{initRos2}}
+\index{initRos2@{initRos2}!ArisNode@{ArisNode}}
+\doxysubsubsection{\texorpdfstring{initRos2()}{initRos2()}}
+{\footnotesize\ttfamily void Aris\+Node\+::init\+Ros2 (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+\doxysubsection{Member Data Documentation}
+\mbox{\Hypertarget{classArisNode_a6be3e4a3344ee733d3a2aebf9a94cb8b}\label{classArisNode_a6be3e4a3344ee733d3a2aebf9a94cb8b}} 
+\index{ArisNode@{ArisNode}!cs\_@{cs\_}}
+\index{cs\_@{cs\_}!ArisNode@{ArisNode}}
+\doxysubsubsection{\texorpdfstring{cs\_}{cs\_}}
+{\footnotesize\ttfamily aris\+::server\+::\+Control\+Server\& Aris\+Node\+::cs\+\_\+}
+
+\mbox{\Hypertarget{classArisNode_aeabf5734fb34f72dbdb6bb0fd0d29f2b}\label{classArisNode_aeabf5734fb34f72dbdb6bb0fd0d29f2b}} 
+\index{ArisNode@{ArisNode}!joint\_pos\_fdb\_@{joint\_pos\_fdb\_}}
+\index{joint\_pos\_fdb\_@{joint\_pos\_fdb\_}!ArisNode@{ArisNode}}
+\doxysubsubsection{\texorpdfstring{joint\_pos\_fdb\_}{joint\_pos\_fdb\_}}
+{\footnotesize\ttfamily double Aris\+Node\+::joint\+\_\+pos\+\_\+fdb\+\_\+\mbox{[}12\mbox{]}}
+
+\mbox{\Hypertarget{classArisNode_ae0d6793a89d61ec3e8f78409781fe40f}\label{classArisNode_ae0d6793a89d61ec3e8f78409781fe40f}} 
+\index{ArisNode@{ArisNode}!joint\_tor\_fdb\_@{joint\_tor\_fdb\_}}
+\index{joint\_tor\_fdb\_@{joint\_tor\_fdb\_}!ArisNode@{ArisNode}}
+\doxysubsubsection{\texorpdfstring{joint\_tor\_fdb\_}{joint\_tor\_fdb\_}}
+{\footnotesize\ttfamily double Aris\+Node\+::joint\+\_\+tor\+\_\+fdb\+\_\+\mbox{[}12\mbox{]}}
+
+\mbox{\Hypertarget{classArisNode_a8398d5359266394f17af2fc59538969b}\label{classArisNode_a8398d5359266394f17af2fc59538969b}} 
+\index{ArisNode@{ArisNode}!joint\_vel\_fdb\_@{joint\_vel\_fdb\_}}
+\index{joint\_vel\_fdb\_@{joint\_vel\_fdb\_}!ArisNode@{ArisNode}}
+\doxysubsubsection{\texorpdfstring{joint\_vel\_fdb\_}{joint\_vel\_fdb\_}}
+{\footnotesize\ttfamily double Aris\+Node\+::joint\+\_\+vel\+\_\+fdb\+\_\+\mbox{[}12\mbox{]}}
+
+\mbox{\Hypertarget{classArisNode_a09cc77789924e84e134f8d1d6bdd4633}\label{classArisNode_a09cc77789924e84e134f8d1d6bdd4633}} 
+\index{ArisNode@{ArisNode}!msg\_joint\_state\_@{msg\_joint\_state\_}}
+\index{msg\_joint\_state\_@{msg\_joint\_state\_}!ArisNode@{ArisNode}}
+\doxysubsubsection{\texorpdfstring{msg\_joint\_state\_}{msg\_joint\_state\_}}
+{\footnotesize\ttfamily sensor\+\_\+msgs\+::msg\+::\+Joint\+State Aris\+Node\+::msg\+\_\+joint\+\_\+state\+\_\+}
+
+\mbox{\Hypertarget{classArisNode_aaf61c77ba16d0e337e677d12376ce22a}\label{classArisNode_aaf61c77ba16d0e337e677d12376ce22a}} 
+\index{ArisNode@{ArisNode}!publisher\_joint\_state\_@{publisher\_joint\_state\_}}
+\index{publisher\_joint\_state\_@{publisher\_joint\_state\_}!ArisNode@{ArisNode}}
+\doxysubsubsection{\texorpdfstring{publisher\_joint\_state\_}{publisher\_joint\_state\_}}
+{\footnotesize\ttfamily rclcpp\+::\+Publisher$<$sensor\+\_\+msgs\+::msg\+::\+Joint\+State$>$\+::Shared\+Ptr Aris\+Node\+::publisher\+\_\+joint\+\_\+state\+\_\+}
+
+\mbox{\Hypertarget{classArisNode_a2775290d7c0b2d682b855d32ecc9b5d7}\label{classArisNode_a2775290d7c0b2d682b855d32ecc9b5d7}} 
+\index{ArisNode@{ArisNode}!timer\_pub\_joint\_state\_@{timer\_pub\_joint\_state\_}}
+\index{timer\_pub\_joint\_state\_@{timer\_pub\_joint\_state\_}!ArisNode@{ArisNode}}
+\doxysubsubsection{\texorpdfstring{timer\_pub\_joint\_state\_}{timer\_pub\_joint\_state\_}}
+{\footnotesize\ttfamily rclcpp\+::\+Timer\+Base\+::\+Shared\+Ptr Aris\+Node\+::timer\+\_\+pub\+\_\+joint\+\_\+state\+\_\+}
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+a10\+\_\+dual/src/\mbox{\hyperlink{aris__node_8hpp}{aris\+\_\+node.\+hpp}}\item 
+a10\+\_\+dual/src/\mbox{\hyperlink{aris__node_8cpp}{aris\+\_\+node.\+cpp}}\end{DoxyCompactItemize}

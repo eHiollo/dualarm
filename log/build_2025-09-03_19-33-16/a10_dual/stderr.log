@@ -1,0 +1,68 @@
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:34:52:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+   34 |                         aris::dynamic::MultiModel& [01;31m[Karm1[m[K
+      |                                                    [01;31m[K^~~~[m[K
+      |                                                        [32m[K;[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:35:52:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+   35 |                         aris::dynamic::MultiModel& [01;31m[Karm2[m[K
+      |                                                    [01;31m[K^~~~[m[K
+      |                                                        [32m[K;[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:36:47:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+   36 |                         aris::dynamic::Model& [01;31m[Kmodel_a1[m[K
+      |                                               [01;31m[K^~~~~~~~[m[K
+      |                                                       [32m[K;[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:37:47:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+   37 |                         aris::dynamic::Model& [01;31m[Kmodel_a1[m[K
+      |                                               [01;31m[K^~~~~~~~[m[K
+      |                                                       [32m[K;[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:37:47:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Karis::dynamic::Model& my_cmd::MoveLL::Imp::model_a1[m[K’
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:36:47:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Karis::dynamic::Model& my_cmd::MoveLL::Imp::model_a1[m[K’
+   36 |                         aris::dynamic::Model& [01;36m[Kmodel_a1[m[K
+      |                                               [01;36m[K^~~~~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:38:55:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+   38 |                         aris::dynamic::GeneralMotion& [01;31m[KeeA1[m[K
+      |                                                       [01;31m[K^~~~[m[K
+      |                                                           [32m[K;[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:39:55:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+   39 |                         aris::dynamic::GeneralMotion& [01;31m[KeeA1[m[K
+      |                                                       [01;31m[K^~~~[m[K
+      |                                                           [32m[K;[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:39:55:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Karis::dynamic::GeneralMotion& my_cmd::MoveLL::Imp::eeA1[m[K’
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:38:55:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Karis::dynamic::GeneralMotion& my_cmd::MoveLL::Imp::eeA1[m[K’
+   38 |                         aris::dynamic::GeneralMotion& [01;36m[KeeA1[m[K
+      |                                                       [01;36m[K^~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:41:10:[m[K [01;31m[Kerror: [m[Kcannot define member function ‘[01m[Kmy_cmd::MoveLL::prepareNrt[m[K’ within ‘[01m[Kmy_cmd::MoveLL::Imp[m[K’
+   41 |     auto [01;31m[KMoveLL[m[K::prepareNrt()->void
+      |          [01;31m[K^~~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:80:14:[m[K [01;31m[Kerror: [m[Kcannot define member function ‘[01m[Kmy_cmd::MoveLL::executeRT[m[K’ within ‘[01m[Kmy_cmd::MoveLL::Imp[m[K’
+   80 |         auto [01;31m[KMoveLL[m[K::executeRT()->int
+      |              [01;31m[K^~~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:103:9:[m[K [01;31m[Kerror: [m[Kcannot define member function ‘[01m[Kmy_cmd::MoveLL::MoveLL[m[K’ within ‘[01m[Kmy_cmd::MoveLL::Imp[m[K’
+  103 |         [01;31m[KMoveLL[m[K::MoveLL(const std::string& name)
+      |         [01;31m[K^~~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:118:5:[m[K [01;31m[Kerror: [m[Kcannot define member function ‘[01m[Kmy_cmd::MoveLL::MoveLL[m[K’ within ‘[01m[Kmy_cmd::MoveLL::Imp[m[K’
+  118 |     [01;31m[KMoveLL[m[K::~MoveLL() = default;
+      |     [01;31m[K^~~~~~[m[K
+In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/core/core.hpp:13[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:1[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:122:9:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Knamespace[m[K’
+  122 |         [01;31m[KARIS_REGISTRATION[m[K{
+      |         [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:122:9:[m[K [01;31m[Kerror: [m[K‘[01m[Karis_reflection_help_class__[m[K’ does not name a type
+  122 |         [01;31m[KARIS_REGISTRATION[m[K{
+      |         [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:122:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kstatic void my_cmd::MoveLL::Imp::aris_reflection_register_function_()[m[K’ cannot be overloaded with ‘[01m[Kstatic void my_cmd::MoveLL::Imp::aris_reflection_register_function_()[m[K’
+  122 |         [01;31m[KARIS_REGISTRATION[m[K{
+      |         [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:122:9:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Kstatic void my_cmd::MoveLL::Imp::aris_reflection_register_function_()[m[K’
+  122 |         [01;36m[KARIS_REGISTRATION[m[K{
+      |         [01;36m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:127:10:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ after struct definition
+  127 |         }[01;31m[K}[m[K
+      |          [01;31m[K^[m[K
+      |          [32m[K;[m[K
+gmake[2]: *** [CMakeFiles/a10_dual.dir/build.make:160：CMakeFiles/a10_dual.dir/src/movel.cpp.o] 错误 1
+gmake[2]: *** 正在等待未完成的任务....
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/a10_dual.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

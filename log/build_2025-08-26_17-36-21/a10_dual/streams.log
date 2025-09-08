@@ -1,0 +1,13 @@
+[0.010s] Invoking command in '/home/allen/ros2_ws/build/a10_dual': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/allen/ros2_ws/build/a10_dual -- -j8 -l8
+[0.069s] [35m[1mConsolidate compiler generated dependencies of target a10_dual[0m
+[0.085s] [ 25%] [32mBuilding CXX object CMakeFiles/a10_dual.dir/src/aris_node.cpp.o[0m
+[0.085s] [ 25%] [32mBuilding CXX object CMakeFiles/a10_dual.dir/src/movel.cpp.o[0m
+[0.098s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1:10:[m[K [01;31m[Kfatal error: [m[KMoveLL.hpp: 没有那个文件或目录
+[0.099s]     1 | #include [01;31m[K"MoveLL.hpp"[m[K
+[0.099s]       |          [01;31m[K^~~~~~~~~~~~[m[K
+[0.099s] compilation terminated.
+[0.099s] gmake[2]: *** [CMakeFiles/a10_dual.dir/build.make:160：CMakeFiles/a10_dual.dir/src/movel.cpp.o] 错误 1
+[0.099s] gmake[2]: *** 正在等待未完成的任务....
+[4.558s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/a10_dual.dir/all] 错误 2
+[4.558s] gmake: *** [Makefile:146：all] 错误 2
+[4.559s] Invoked command in '/home/allen/ros2_ws/build/a10_dual' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/allen/ros2_ws/build/a10_dual -- -j8 -l8

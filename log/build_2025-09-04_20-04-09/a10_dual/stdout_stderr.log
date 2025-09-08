@@ -1,0 +1,55 @@
+[35m[1mConsolidate compiler generated dependencies of target a10_dual[0m
+[ 12%] [32mBuilding CXX object CMakeFiles/a10_dual.dir/src/movel.cpp.o[0m
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:[m[K In member function ‘[01m[Kvirtual int my_cmd::MoveLL::executeRT()[m[K’:
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:145:102:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[Kcount[m[K’
+  145 |                                 std::cout<<"【正在运动】距离目标点"<<Dis(imp_->arm1_p_d,imp_->arm1_p)[01;31m[Kc[m[K[32m[Kount[m[K()<<std::endl;}
+      |                                                                                                      [01;31m[K^[m[K[32m[K~~~~[m[K
+      |                                                                                                      [32m[K;[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:[m[K At global scope:
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:148:17:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kelse[m[K’
+  148 |                 [01;31m[Kelse[m[K{
+      |                 [01;31m[K^~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:153:25:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kif[m[K’
+  153 |                         [01;31m[Kif[m[K(count()==10000) return 0;
+      |                         [01;31m[K^~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:154:25:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[Kreturn[m[K’
+  154 |                         [01;31m[Kreturn[m[K count();
+      |                         [01;31m[K^~~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:156:9:[m[K [01;31m[Kerror: [m[K‘[01m[KMoveLL[m[K’ does not name a type
+  156 |         [01;31m[KMoveLL[m[K::MoveLL(const std::string& name)
+      |         [01;31m[K^~~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:171:5:[m[K [01;31m[Kerror: [m[K‘[01m[KMoveLL[m[K’ does not name a type
+  171 |     [01;31m[KMoveLL[m[K::~MoveLL() = default;
+      |     [01;31m[K^~~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:[m[K In function ‘[01m[Kvoid aris_reflection_register_function_()[m[K’:
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:177:36:[m[K [01;31m[Kerror: [m[K‘[01m[KMoveLL[m[K’ was not declared in this scope; did you mean ‘[01m[Kmy_cmd::MoveLL[m[K’?
+  177 |                 aris::core::class_<[01;31m[KMoveLL[m[K>("MoveLL")
+      |                                    [01;31m[K^~~~~~[m[K
+      |                                    [32m[Kmy_cmd::MoveLL[m[K
+In file included from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:8:7:[m[K [01;36m[Knote: [m[K‘[01m[Kmy_cmd::MoveLL[m[K’ declared here
+    8 | class [01;36m[KMoveLL[m[K : public aris::core::CloneObject<MoveLL, aris::plan::Plan>
+      |       [01;36m[K^~~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:177:42:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  177 |                 aris::core::class_<MoveLL[01;31m[K>[m[K("MoveLL")
+      |                                          [01;31m[K^[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:178:50:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+  178 |                         .inherit<aris::plan::Plan[01;31m[K>[m[K();
+      |                                                  [01;31m[K^[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:178:52:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K)[m[K’ token
+  178 |                         .inherit<aris::plan::Plan>([01;31m[K)[m[K;
+      |                                                    [01;31m[K^[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:[m[K At global scope:
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:182:16:[m[K [01;31m[Kerror: [m[K‘[01m[KMoveLL[m[K’ has not been declared
+  182 |         double [01;31m[KMoveLL[m[K::Dis(const double arr1[6], const double arr2[6]) {
+      |                [01;31m[K^~~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:191:1:[m[K [01;31m[Kerror: [m[Kexpected declaration before ‘[01m[K}[m[K’ token
+  191 | [01;31m[K}[m[K
+      | [01;31m[K^[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:[m[K In member function ‘[01m[Kvirtual int my_cmd::MoveLL::executeRT()[m[K’:
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:147:25:[m[K [01;35m[Kwarning: [m[Kcontrol reaches end of non-void function [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreturn-type-Wreturn-type]8;;[m[K]
+  147 |                         [01;35m[K}[m[K
+      |                         [01;35m[K^[m[K
+gmake[2]: *** [CMakeFiles/a10_dual.dir/build.make:160：CMakeFiles/a10_dual.dir/src/movel.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/a10_dual.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

@@ -1,0 +1,12 @@
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:[m[K In member function ‘[01m[Kvirtual int my_cmd::MoveLL::executeRT()[m[K’:
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:107:38:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct my_cmd::MoveLL::Imp[m[K’ has no member named ‘[01m[Kimp_[m[K’
+  107 |                         if(Dis(imp_->[01;31m[Kimp_[m[K->arm1_p,imp_->arm1_p_d < 0.01)) return 0;
+      |                                      [01;31m[K^~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:107:66:[m[K [01;31m[Kerror: [m[Kinvalid operands of types ‘[01m[Kdouble [6][m[K’ and ‘[01m[Kdouble[m[K’ to binary ‘[01m[Koperator<[m[K’
+  107 |                         if(Dis(imp_->imp_->arm1_p,[32m[Kimp_->arm1_p_d[m[K [01;31m[K<[m[K [34m[K0.01[m[K)) return 0;
+      |                                                   [32m[K~~~~~~~~~~~~~~[m[K [01;31m[K^[m[K [34m[K~~~~[m[K
+      |                                                         [32m[K|[m[K          [34m[K|[m[K
+      |                                                         [32m[Kdouble [6][m[K [34m[Kdouble[m[K
+gmake[2]: *** [CMakeFiles/a10_dual.dir/build.make:160：CMakeFiles/a10_dual.dir/src/movel.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/a10_dual.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

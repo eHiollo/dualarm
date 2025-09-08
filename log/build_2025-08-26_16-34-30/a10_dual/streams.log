@@ -1,0 +1,11 @@
+[0.011s] Invoking command in '/home/allen/ros2_ws/build/a10_dual': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/allen/ros2_ws/build/a10_dual -- -j8 -l8
+[0.056s] [35m[1mConsolidate compiler generated dependencies of target a10_dual[0m
+[0.076s] [ 12%] [32mBuilding CXX object CMakeFiles/a10_dual.dir/src/aris_node.cpp.o[0m
+[3.203s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/aris_node.cpp:[m[K In member function ‘[01m[Kvoid ArisNode::initRos2()[m[K’:
+[3.203s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/aris_node.cpp:59:33:[m[K [01;31m[Kerror: [m[Ka function-definition is not allowed here before ‘[01m[K{[m[K’ token
+[3.203s]    59 | int main(int argc, char** argv) [01;31m[K{[m[K
+[3.203s]       |                                 [01;31m[K^[m[K
+[4.191s] gmake[2]: *** [CMakeFiles/a10_dual.dir/build.make:90：CMakeFiles/a10_dual.dir/src/aris_node.cpp.o] 错误 1
+[4.192s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/a10_dual.dir/all] 错误 2
+[4.192s] gmake: *** [Makefile:146：all] 错误 2
+[4.195s] Invoked command in '/home/allen/ros2_ws/build/a10_dual' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/allen/ros2_ws/build/a10_dual -- -j8 -l8

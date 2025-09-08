@@ -1,0 +1,10 @@
+[0.014s] Invoking command in '/home/allen/ros2_ws/build/a10_dual': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/allen/ros2_ws/build/a10_dual -- -j8 -l8
+[0.070s] [ 12%] [32mBuilding CXX object CMakeFiles/a10_dual.dir/src/movel.cpp.o[0m
+[0.084s] [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1:10:[m[K [01;31m[Kfatal error: [m[KMoveL_Advanced.hpp: 没有那个文件或目录
+[0.084s]     1 | #include [01;31m[K"MoveL_Advanced.hpp"[m[K
+[0.084s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[0.085s] compilation terminated.
+[0.090s] gmake[2]: *** [CMakeFiles/a10_dual.dir/build.make:160：CMakeFiles/a10_dual.dir/src/movel.cpp.o] 错误 1
+[0.093s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/a10_dual.dir/all] 错误 2
+[0.093s] gmake: *** [Makefile:146：all] 错误 2
+[0.101s] Invoked command in '/home/allen/ros2_ws/build/a10_dual' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/allen/ros2_ws/build/a10_dual -- -j8 -l8

@@ -1,0 +1,45 @@
+[ 12%] [32mBuilding CXX object CMakeFiles/a10_dual.dir/src/movel.cpp.o[0m
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:[m[K In member function ‘[01m[Kvirtual int my_cmd::MoveLL::executeRT()[m[K’:
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:78:62:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Ksize[m[K’ in ‘[01m[K((my_cmd::MoveLL*)this)->my_cmd::MoveLL::imp_.aris::core::ImpPtr<my_cmd::MoveLL::Imp>::operator->()->my_cmd::MoveLL::Imp::target_pos[m[K’, which is of non-class type ‘[01m[Kdouble [6][m[K’
+   78 |                         for(int i = 0 ; i < imp_->target_pos.[01;31m[Ksize[m[K(); i++){
+      |                                                              [01;31m[K^~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:88:24:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kconst[m[K’
+   88 |         MoveLL::MoveLL([01;31m[Kconst[m[K std::string& name)
+      |                        [01;31m[K^~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:88:47:[m[K [01;31m[Kerror: [m[Kcannot call constructor ‘[01m[Kmy_cmd::MoveLL::MoveLL[m[K’ directly [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+   88 |         MoveLL::MoveLL(const std::string& name[01;31m[K)[m[K
+      |                                               [01;31m[K^[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:88:47:[m[K [01;36m[Knote: [m[Kfor a function-style cast, remove the redundant ‘[01m[K::MoveLL[m[K’
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:103:25:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kdefault[m[K’
+  103 |     MoveLL::~MoveLL() = [01;31m[Kdefault[m[K;
+      |                         [01;31m[K^~~~~~~[m[K
+In file included from [01m[K/usr/aris/aris-2.3.10.240826/include/aris/core/core.hpp:13[m[K,
+                 from [01m[K/usr/aris/aris-2.3.10.240826/include/aris.hpp:1[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.hpp:5[m[K,
+                 from [01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:1[m[K:
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:107:9:[m[K [01;31m[Kerror: [m[Kcannot declare static function inside another function
+  107 |         [01;31m[KARIS_REGISTRATION[m[K{
+      |         [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:107:9:[m[K [01;31m[Kerror: [m[Kexpected identifier before ‘[01m[K{[m[K’ token
+  107 |         [01;31m[KARIS_REGISTRATION[m[K{
+      |         [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:107:9:[m[K [01;31m[Kerror: [m[K‘[01m[Karis_reflection_help_class__[m[K’ does not name a type
+  107 |         [01;31m[KARIS_REGISTRATION[m[K{
+      |         [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:107:26:[m[K [01;31m[Kerror: [m[Ka function-definition is not allowed here before ‘[01m[K{[m[K’ token
+  107 |         ARIS_REGISTRATION[01;31m[K{[m[K
+      |                          [01;31m[K^[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:[m[K At global scope:
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:112:2:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K}[m[K’ at end of input
+  112 | }
+      |  [01;31m[K^[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:10:1:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K{[m[K’
+   10 | [01;36m[K{[m[K
+      | [01;36m[K^[m[K
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:[m[K In member function ‘[01m[Kvirtual int my_cmd::MoveLL::executeRT()[m[K’:
+[01m[K/home/allen/ros2_ws/src/a10_dual/src/movel.cpp:112:1:[m[K [01;35m[Kwarning: [m[Kcontrol reaches end of non-void function [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreturn-type-Wreturn-type]8;;[m[K]
+  112 | [01;35m[K}[m[K
+      | [01;35m[K^[m[K
+gmake[2]: *** [CMakeFiles/a10_dual.dir/build.make:160：CMakeFiles/a10_dual.dir/src/movel.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/a10_dual.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2
