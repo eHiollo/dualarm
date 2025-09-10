@@ -21,7 +21,7 @@ namespace my_cmd
 			//Current Vel
 			double v_c[6]{ 0 };
 			//Input Parameter
-			double v = 0.05;
+			double v = 0.01;
 			//double target_pos[6]={0};
 			//Test
 			double actual_v[6]{ 0 };
@@ -36,6 +36,7 @@ namespace my_cmd
 			double zn=0;
 			//临时变量 位置点输入
 			double arm1_p_dump[6]{0};
+			double dis_temp=0;
 
 	};
 
@@ -102,7 +103,7 @@ namespace my_cmd
 
 
 			//选择机械臂并读取参数	
-			if(doubleParam("vel")!=0.005) imp_->v=doubleParam("vel");
+			if(doubleParam("vel")!=0.01) imp_->v=doubleParam("vel");
 			if(imp_->m_==0){
 				//位置
 				if(doubleParam("x")!=0.0001) imp_->arm1_p_d[0]=doubleParam("x");
@@ -144,7 +145,7 @@ namespace my_cmd
 		imp_->arm1_p_dump[2]=imp_->arm1_p[2];
 		//控制速度
 		double dis=Dis(imp_->arm1_p_d,imp_->arm1_p);
-		if(dis > 0.01) {
+		if(dis > imp_->xn && dis > imp_->yn && dis > imp_->zn){
 			//计算每一个运行点
 			imp_->arm1_p_dump[0]+=imp_->xn;
 			imp_->arm1_p_dump[1]+=imp_->yn;
@@ -178,6 +179,19 @@ namespace my_cmd
 			// }
 		}	
 		else{
+			//最后一次运动至目标位置
+			model_a1.setOutputPos(imp_->arm1_p_d);
+			if (model_a1.inverseKinematics() ) {
+                std::cout << "arm1 inverse failed"<< std::endl;
+                return 0;
+            }
+			double arm1_input_pos[6]{0};
+			model_a1.getInputPos(arm1_input_pos);
+
+			for(int j = 0 ; j < 6; j++){
+				controller()->motorPool()[j].setTargetPos(arm1_input_pos[j]);
+			}
+
 			std::cout << "【完成】运动结束，当前位置为"<< imp_->arm1_p[0]<<" "<< imp_->arm1_p[1]<< " "<< imp_->arm1_p[2]<<std::endl;
 			int printDis = Dis(imp_->arm1_p_d,imp_->arm1_p);
 			return 0;

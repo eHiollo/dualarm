@@ -821,7 +821,7 @@
                         <Param name="x"   abbreviation="x" default="0.0001"/>
 			            <Param name="y"   abbreviation="y" default="0.0001"/>
 			            <Param name="z"   abbreviation="z" default="0.0001"/>
-                        <Param name="vel" abbreviation="v" default="0.05"/>
+                        <Param name="vel" abbreviation="v" default="0.01"/>
 					</GroupParam>
 				</Command>
 			</MoveLL>
