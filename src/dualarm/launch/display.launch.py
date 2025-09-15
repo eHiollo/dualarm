@@ -24,36 +24,19 @@ def generate_launch_description():
         parameters=[{'robot_description': robot_desc}]
     )
 
-    # # 设置joint_state_publisher_gui节点
-    # joint_state_publisher_node = Node(
-    #     package='joint_state_publisher_gui',
-    #     executable='joint_state_publisher_gui',
-    #     name='joint_state_publisher_gui',
-    #     output='screen'
-    # )
-
-    # # 启动自定义节点
-    # joint_state_publisher_node = Node(
-    #     package='robot_control',
-    #     executable='joint_pub_node',
-    #     name='joint_pub_node',
-    #     output='screen'
-    # )
-
-    # 设置RVIZ2节点
+    # 设置RVIZ2节点（强制使用系统的 libpthread.so）
     rviz2_node = Node(
         package='rviz2',
         executable='rviz2',
         name='rviz2',
         output='screen',
-        arguments=["-d", get_package_share_directory(package_name) + "/rviz/rviz_config.rviz"]
+        arguments=["-d", get_package_share_directory(package_name) + "/rviz/rviz_config.rviz"],
+        additional_env={'LD_PRELOAD': '/usr/lib/x86_64-linux-gnu/libpthread.so.0'}
     )
 
     # 创建LaunchDescription并添加节点
     ld = LaunchDescription()
     ld.add_action(robot_state_publisher_node)
-    #ld.add_action(joint_state_publisher_node)
     ld.add_action(rviz2_node)
 
     return ld
-
