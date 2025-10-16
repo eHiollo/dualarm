@@ -30,6 +30,7 @@ set(SOURCES
   src/main.cpp
   src/aris_node.cpp
   src/basic_cmd.cpp
+  src/action_chunk_moving.cpp
   src/gravcomp.cpp
   src/force_cmd.cpp
   src/t_curve.cpp
