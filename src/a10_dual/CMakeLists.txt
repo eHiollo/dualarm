@@ -35,6 +35,8 @@ set(SOURCES
   src/force_cmd.cpp
   src/t_curve.cpp
   src/movel.cpp
+  src/x7_tcp_client.cpp
+  src/a10_tcp_client.cpp
 )
 
 add_executable(${PROJECT_NAME} ${SOURCES})
